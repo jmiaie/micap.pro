@@ -98,14 +98,14 @@ export const practices: Practice[] = [
   },
   {
     slug: "software",
-    nav: "Software",
+    nav: "Software Development & Digital Transformations",
     index: "02",
-    title: "Software Development & Tech Consulting",
+    title: "Software Development & Digital Transformations",
     card: "Scoping, architecture, and delivery advice for enterprises deciding what software is worth building.",
     eyebrow: "02  ·  Software",
     lede: "Technical counsel for clients who need software judged the way a capital project is judged: scope, risk, and what it will cost to run.",
     description:
-      "Software development and technology consulting from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.",
+      "Software Development & Digital Transformations from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.",
     media: "software",
     covers: [
       {
@@ -199,19 +199,19 @@ export const practices: Practice[] = [
     ],
     background: [
       "The business practice works on how a portfolio of initiatives is sequenced, staffed, and paid for.",
-      "That advice sits next to capital-program experience on the order of $27 million a year: the cost of getting the sequence wrong, and the discipline of keeping it right.",
+      "That advice sits next to capital-program experience of over $25 million in annual spend on a Class A+ multifamily portfolio of over $3 billion: the cost of getting the sequence wrong, and the discipline of keeping it right.",
     ],
   },
   {
     slug: "construction",
-    nav: "Construction",
+    nav: "Construction Services",
     index: "04",
-    title: "Construction Consulting",
+    title: "Construction Services",
     card: "Owner’s representation for capital projects: scope, cost, schedule, and cost-overrun prevention.",
     eyebrow: "04  ·  Construction",
     lede: "Owner’s-representative support for capital projects. Scope, cost, schedule, and the work of keeping an overrun from becoming the plan.",
     description:
-      "Construction consulting from Micap LLC. Owner’s representation, construction management, value engineering, and cost-overrun prevention.",
+      "Construction Services from Micap LLC. Owner’s representation, construction management, value engineering, and cost-overrun prevention.",
     media: "construction",
     covers: [
       {
@@ -251,20 +251,20 @@ export const practices: Practice[] = [
       },
     ],
     background: [
-      "The construction practice brings owner’s-representative experience on a multi-billion-dollar Class A+ portfolio.",
-      "Capital programs in that work ran about $27 million a year across more than 3,600 units and 30 commercial assets: construction management, value engineering, and cost-overrun prevention. These figures describe practice capability. They are not a client roster.",
+      "The construction practice brings owner’s-representative experience on a Class A+ multifamily portfolio of over $3 billion.",
+      "Project size in that work is over $250 million. Annual spend on that portfolio is over $25 million, across over 3,600 units and 30+ commercial doors: construction management, value engineering, and cost-overrun prevention. These figures describe practice capability. They are not a client roster.",
     ],
   },
   {
     slug: "real-estate",
-    nav: "Real Estate",
+    nav: "Real Estate Advising & Strategy",
     index: "05",
-    title: "Real Estate Consulting",
+    title: "Real Estate Advising & Strategy",
     card: "Capital, acquisitions, and value-add for owners of portfolios and single assets.",
     eyebrow: "05  ·  Real Estate",
     lede: "Advice on capital, acquisitions, and value-add. For clients deciding what to buy, what to improve, and what a number is actually worth.",
     description:
-      "Real estate consulting from Micap LLC. Capital, acquisitions, and value-add for enterprise and private owners.",
+      "Real Estate Advising & Strategy from Micap LLC. Capital, acquisitions, and value-add for enterprise and private owners.",
     media: "real-estate",
     covers: [
       {
@@ -305,7 +305,7 @@ export const practices: Practice[] = [
     ],
     background: [
       "The real estate practice advises on capital, acquisitions, and value-add for multifamily and commercial property.",
-      "That work draws on owner’s-side experience with a multi-billion-dollar Class A+ portfolio: capital programs of about $27 million a year, more than 3,600 units, and 30 commercial assets.",
+      "That work draws on owner’s-representative experience with a Class A+ multifamily portfolio of over $3 billion: project size over $250 million, over $25 million in annual spend on that portfolio, over 3,600 units, and 30+ commercial doors.",
       "Micap advises on the decision. This page is not an offer of securities and not a brokerage solicitation.",
     ],
   },
@@ -400,19 +400,19 @@ export const firmCapabilities = [
       "Three clusters our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM).",
   },
   {
-    term: "Software Development & Tech Consulting",
+    term: "Software Development & Digital Transformations",
     detail:
       "Python, TypeScript, AWS, Terraform, Docker, Kubernetes, and PostgreSQL. Lab and AI engineering sit with sister firm Micap AI.",
   },
   {
     term: "Owner’s representation",
     detail:
-      "Experience on a multi-billion-dollar Class A+ portfolio, from the documents through the field.",
+      "Experience on a Class A+ multifamily portfolio of over $3 billion, from the documents through the field.",
   },
   {
     term: "Capital programs",
     detail:
-      "Programs of about $27 million a year, across more than 3,600 units and 30 commercial assets.",
+      "Project size over $250 million, and over $25 million in annual spend on that portfolio, across over 3,600 units and 30+ commercial doors.",
   },
   {
     term: "Construction",
@@ -448,15 +448,15 @@ export const organizationJsonLd = {
   areaServed: "Worldwide",
   knowsAbout: [
     "Fractional Executive Services",
-    "Software consulting",
+    "Software Development & Digital Transformations",
     "Business consulting",
     "Fractional CEO",
     "Fractional executive leadership",
     "Fractional CXO",
     "Fractional CAIO",
     "Go-to-market leadership",
-    "Construction consulting",
-    "Real estate consulting",
+    "Construction Services",
+    "Real Estate Advising & Strategy",
     "Owner's representation",
     "Capital planning",
   ],

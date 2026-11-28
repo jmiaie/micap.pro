@@ -8,9 +8,11 @@ import { fractionalGroups, practices, type Practice } from "@/lib/site";
 export function PracticeView({
   practice,
   children,
+  hero,
 }: {
   practice: Practice;
   children?: ReactNode;
+  hero?: ReactNode;
 }) {
   const others = practices.filter((item) => item.slug !== practice.slug);
   const url = `https://micap.pro/${practice.slug}/`;
@@ -91,25 +93,27 @@ export function PracticeView({
           },
         }}
       />
-      <SplitHero
-        eyebrow={practice.eyebrow}
-        title={practice.title}
-        lede={practice.lede}
-        mediaKey={practice.media}
-      >
-        <Link
-          href="/contact/"
-          className="inline-flex min-h-12 items-center bg-cream px-5 text-sm font-semibold text-ink hover:bg-white"
+      {hero ?? (
+        <SplitHero
+          eyebrow={practice.eyebrow}
+          title={practice.title}
+          lede={practice.lede}
+          mediaKey={practice.media}
         >
-          Discuss this work
-        </Link>
-        <Link
-          href="/#divisions"
-          className="inline-flex min-h-12 items-center border border-cream/30 px-5 text-sm font-semibold text-cream hover:border-cream"
-        >
-          All divisions
-        </Link>
-      </SplitHero>
+          <Link
+            href="/contact/"
+            className="inline-flex min-h-12 items-center bg-cream px-5 text-sm font-semibold text-ink hover:bg-white"
+          >
+            Discuss this work
+          </Link>
+          <Link
+            href="/#divisions"
+            className="inline-flex min-h-12 items-center border border-cream/30 px-5 text-sm font-semibold text-cream hover:border-cream"
+          >
+            All divisions
+          </Link>
+        </SplitHero>
+      )}
 
       {practice.covers.length > 0 ? (
         <section className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
@@ -192,7 +196,7 @@ export function PracticeView({
                   <span className="text-xs font-semibold uppercase tracking-eyebrow text-brass">
                     {item.index}
                   </span>
-                  <span className="mt-4 font-display text-2xl font-medium text-ink">
+                  <span className="mt-4 text-balance font-display text-2xl font-medium leading-tight text-ink">
                     {item.nav}
                   </span>
                   <span className="mt-3 text-sm leading-relaxed text-muted">
