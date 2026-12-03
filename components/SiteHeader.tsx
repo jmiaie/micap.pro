@@ -10,11 +10,13 @@ const links = [
     href: `/${practice.slug}/`,
     label: practice.nav,
   })),
+  { href: "/insights/", label: "Insights" },
   { href: "/about/", label: "About" },
 ];
 
 function isCurrent(pathname: string, href: string) {
   const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  if (href === "/insights/") return path.startsWith("/insights/");
   return path === href;
 }
 
