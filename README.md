@@ -3,7 +3,7 @@
 Marketing site for **Micap LLC**, a multinational business and technology consultancy. Five divisions:
 
 1. Fractional Executive Services
-2. Software Development & Digital Transformations
+2. AI & Software Dev
 3. Business Consulting
 4. Construction Services
 5. Real Estate Advising & Strategy (capital, acquisitions, value-add)

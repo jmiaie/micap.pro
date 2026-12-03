@@ -25,8 +25,9 @@ export default function SoftwarePage() {
             <p className="mt-5 max-w-prose text-base leading-relaxed text-cream/80">
               Micap AI, at micap.ai, is the sister company and the AI
               engineering firm. Product builds, applied AI, and lab work live
-              there. This division is the consulting side: what to build, how
-              to structure it, and whether the plan in front of you is sound.
+              there. AI & Software Dev is the consulting side: what to
+              build, how to structure it, and whether the plan in front of you
+              is sound.
             </p>
           </div>
           <div className="lg:col-span-5">

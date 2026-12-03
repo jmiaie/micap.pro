@@ -98,14 +98,14 @@ export const practices: Practice[] = [
   },
   {
     slug: "software",
-    nav: "Software Development & Digital Transformations",
+    nav: "AI & Software Dev",
     index: "02",
-    title: "Software Development & Digital Transformations",
-    card: "Scoping, architecture, and delivery advice for enterprises deciding what software is worth building.",
-    eyebrow: "02  ·  Software",
-    lede: "Technical counsel for clients who need software judged the way a capital project is judged: scope, risk, and what it will cost to run.",
+    title: "AI & Software Dev",
+    card: "Scoping, architecture, and delivery advice for enterprises deciding what software is worth building, and when applied AI belongs in the plan.",
+    eyebrow: "02  ·  AI & Software",
+    lede: "Technical counsel for clients who need software and applied AI judged the way a capital project is judged: scope, risk, and what it will cost to run.",
     description:
-      "Software Development & Digital Transformations from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.",
+      "AI & Software Dev from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.",
     media: "software",
     covers: [
       {
@@ -146,7 +146,7 @@ export const practices: Practice[] = [
     ],
     background: [
       "Our consultants advise in Python and TypeScript, on AWS, with Terraform, Docker, Kubernetes, and PostgreSQL.",
-      "Micap LLC’s software division is the consulting practice. Micap AI, at micap.ai, is the sister company: the Software Lab and AI Engineering firm. Product builds and lab work live there.",
+      "AI & Software Dev is the consulting practice. Micap AI, at micap.ai, is the sister company: the Software Lab and AI Engineering firm. Product builds and lab work live there.",
     ],
   },
   {
@@ -400,7 +400,7 @@ export const firmCapabilities = [
       "Three clusters our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM).",
   },
   {
-    term: "Software Development & Digital Transformations",
+    term: "AI & Software Dev",
     detail:
       "Python, TypeScript, AWS, Terraform, Docker, Kubernetes, and PostgreSQL. Lab and AI engineering sit with sister firm Micap AI.",
   },
@@ -448,7 +448,7 @@ export const organizationJsonLd = {
   areaServed: "Worldwide",
   knowsAbout: [
     "Fractional Executive Services",
-    "Software Development & Digital Transformations",
+    "AI & Software Dev",
     "Business consulting",
     "Fractional CEO",
     "Fractional executive leadership",
