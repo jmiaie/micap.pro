@@ -98,14 +98,14 @@ export const practices: Practice[] = [
   },
   {
     slug: "software",
-    nav: "Software & AI Development",
+    nav: "AI & Software Dev",
     index: "02",
-    title: "Software & AI Development",
+    title: "AI & Software Dev",
     card: "Scoping, architecture, and delivery advice for enterprises deciding what software is worth building, and when applied AI belongs in the plan.",
-    eyebrow: "02  ·  Software & AI",
+    eyebrow: "02  ·  AI & Software",
     lede: "Technical counsel for clients who need software and applied AI judged the way a capital project is judged: scope, risk, and what it will cost to run.",
     description:
-      "Software & AI Development from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.",
+      "AI & Software Dev from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.",
     media: "software",
     covers: [
       {
@@ -146,7 +146,7 @@ export const practices: Practice[] = [
     ],
     background: [
       "Our consultants advise in Python and TypeScript, on AWS, with Terraform, Docker, Kubernetes, and PostgreSQL.",
-      "Software & AI Development is the consulting practice. Micap AI, at micap.ai, is the sister company: the Software Lab and AI Engineering firm. Product builds and lab work live there.",
+      "AI & Software Dev is the consulting practice. Micap AI, at micap.ai, is the sister company: the Software Lab and AI Engineering firm. Product builds and lab work live there.",
     ],
   },
   {
@@ -400,7 +400,7 @@ export const firmCapabilities = [
       "Three clusters our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM).",
   },
   {
-    term: "Software & AI Development",
+    term: "AI & Software Dev",
     detail:
       "Python, TypeScript, AWS, Terraform, Docker, Kubernetes, and PostgreSQL. Lab and AI engineering sit with sister firm Micap AI.",
   },
@@ -448,7 +448,7 @@ export const organizationJsonLd = {
   areaServed: "Worldwide",
   knowsAbout: [
     "Fractional Executive Services",
-    "Software & AI Development",
+    "AI & Software Dev",
     "Business consulting",
     "Fractional CEO",
     "Fractional executive leadership",

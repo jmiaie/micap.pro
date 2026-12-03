@@ -30,7 +30,7 @@ export default function AboutPage() {
             <p>
               Micap LLC is a multinational business and technology consultancy. We work with
               enterprise clients through five practices: fractional executive
-              services, Software & AI Development, business consulting,
+              services, AI & Software Dev, business consulting,
               construction consulting, and real estate consulting. A client can
               start in one practice. The work often crosses them.
             </p>
