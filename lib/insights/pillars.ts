@@ -15,7 +15,7 @@ export const pillars = [
   },
   {
     slug: "software",
-    title: "Software Development & Tech Consulting",
+    title: "Software & AI Development",
     description:
       "Notes on scope, architecture, and delivery. Lab and AI engineering sit with sister firm Micap AI. The practice page describes the engagement.",
     practiceSlug: "software",
