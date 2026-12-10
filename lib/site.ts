@@ -207,17 +207,13 @@ export const practices: Practice[] = [
     nav: "Construction Services",
     index: "04",
     title: "Construction Services",
-    card: "Owner’s representation for capital projects: scope, cost, schedule, and cost-overrun prevention.",
+    card: "Construction management, value engineering, and cost-overrun prevention for capital projects.",
     eyebrow: "04  ·  Construction",
-    lede: "Owner’s-representative support for capital projects. Scope, cost, schedule, and the work of keeping an overrun from becoming the plan.",
+    lede: "Construction management for capital projects. Scope, cost, schedule, value engineering, and the work of keeping an overrun from becoming the plan.",
     description:
-      "Construction Services from Micap LLC. Owner’s representation, construction management, value engineering, and cost-overrun prevention.",
+      "Construction Services from Micap LLC. Construction management, value engineering, and cost-overrun prevention.",
     media: "construction",
     covers: [
-      {
-        title: "Owner’s representation",
-        body: "A seat on the owner’s side of capital and construction programs, from the documents through the field.",
-      },
       {
         title: "Construction management",
         body: "Design, procurement, and delivery held to the scope the owner actually approved.",
@@ -251,7 +247,7 @@ export const practices: Practice[] = [
       },
     ],
     background: [
-      "The construction practice brings owner’s-representative experience on a Class A+ multifamily portfolio of over $3 billion.",
+      "The construction practice draws on a Class A+ multifamily portfolio of over $3 billion.",
       "Project size in that work is over $250 million. Annual spend on that portfolio is over $25 million, across over 3,600 units and 30+ commercial doors: construction management, value engineering, and cost-overrun prevention. These figures describe practice capability. They are not a client roster.",
     ],
   },
@@ -260,13 +256,17 @@ export const practices: Practice[] = [
     nav: "Real Estate Advising & Strategy",
     index: "05",
     title: "Real Estate Advising & Strategy",
-    card: "Capital, acquisitions, and value-add for owners of portfolios and single assets.",
+    card: "Owner’s representation, capital, acquisitions, and value-add for owners of portfolios and single assets.",
     eyebrow: "05  ·  Real Estate",
-    lede: "Advice on capital, acquisitions, and value-add. For clients deciding what to buy, what to improve, and what a number is actually worth.",
+    lede: "Owner’s representation, and advice on capital, acquisitions, and value-add. For clients deciding what to buy, what to improve, and what a number is actually worth.",
     description:
-      "Real Estate Advising & Strategy from Micap LLC. Capital, acquisitions, and value-add for enterprise and private owners.",
+      "Real Estate Advising & Strategy from Micap LLC. Owner’s representation, capital, acquisitions, and value-add for enterprise and private owners.",
     media: "real-estate",
     covers: [
+      {
+        title: "Owner’s representation",
+        body: "A seat on the owner’s side of portfolios and single assets, from the documents through the field.",
+      },
       {
         title: "Acquisitions",
         body: "Basis, condition, and the work the price assumes will happen after closing. The question is what the number leaves unsaid.",
@@ -304,7 +304,7 @@ export const practices: Practice[] = [
       },
     ],
     background: [
-      "The real estate practice advises on capital, acquisitions, and value-add for multifamily and commercial property.",
+      "The real estate practice provides owner’s representation and advises on capital, acquisitions, and value-add for multifamily and commercial property.",
       "That work draws on owner’s-representative experience with a Class A+ multifamily portfolio of over $3 billion: project size over $250 million, over $25 million in annual spend on that portfolio, over 3,600 units, and 30+ commercial doors.",
       "Micap advises on the decision. This page is not an offer of securities and not a brokerage solicitation.",
     ],
@@ -405,11 +405,6 @@ export const firmCapabilities = [
       "Python, TypeScript, AWS, Terraform, Docker, Kubernetes, and PostgreSQL. Lab and AI engineering sit with sister firm Micap AI.",
   },
   {
-    term: "Owner’s representation",
-    detail:
-      "Experience on a Class A+ multifamily portfolio of over $3 billion, from the documents through the field.",
-  },
-  {
     term: "Capital programs",
     detail:
       "Project size over $250 million, and over $25 million in annual spend on that portfolio, across over 3,600 units and 30+ commercial doors.",
@@ -422,7 +417,12 @@ export const firmCapabilities = [
   {
     term: "Real estate",
     detail:
-      "Capital, acquisitions, and value-add for multifamily and commercial property.",
+      "Owner’s representation, capital, acquisitions, and value-add for multifamily and commercial property.",
+  },
+  {
+    term: "Owner’s representation",
+    detail:
+      "Experience on a Class A+ multifamily portfolio of over $3 billion, from the documents through the field.",
   },
 ];
 
