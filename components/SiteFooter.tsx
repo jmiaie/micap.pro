@@ -73,9 +73,17 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-line">
-        <div className="mx-auto flex max-w-page flex-col gap-2 px-6 py-5 text-xs text-faint sm:flex-row sm:items-center sm:justify-between sm:px-10">
+        <div className="mx-auto flex max-w-page flex-col gap-3 px-6 py-5 text-xs text-faint sm:flex-row sm:items-center sm:justify-between sm:px-10">
           <p>© {new Date().getFullYear()} Micap LLC. All rights reserved.</p>
-          <p>micap.pro</p>
+          <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <Link href="/privacy/" className="font-medium text-ink hover:text-brass">
+              Privacy Policy
+            </Link>
+            <Link href="/terms/" className="font-medium text-ink hover:text-brass">
+              Terms of Service
+            </Link>
+            <span>micap.pro</span>
+          </nav>
         </div>
       </div>
     </footer>

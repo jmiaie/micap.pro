@@ -1,5 +1,7 @@
 export const CONTACT_EMAIL = "info@micap.pro";
 
+export const LEGAL_EFFECTIVE_DATE = "December 10, 2026";
+
 export const SITE = {
   name: "Micap LLC",
   url: "https://micap.pro",
@@ -426,7 +428,11 @@ export const firmCapabilities = [
   },
 ];
 
-export const routes: { path: string; priority: number }[] = [
+export const routes: {
+  path: string;
+  priority: number;
+  lastModified?: string;
+}[] = [
   { path: "/", priority: 1 },
   { path: "/fractional/", priority: 0.8 },
   { path: "/software/", priority: 0.8 },
@@ -435,6 +441,8 @@ export const routes: { path: string; priority: number }[] = [
   { path: "/real-estate/", priority: 0.8 },
   { path: "/about/", priority: 0.6 },
   { path: "/contact/", priority: 0.6 },
+  { path: "/privacy/", priority: 0.3, lastModified: "2026-12-10" },
+  { path: "/terms/", priority: 0.3, lastModified: "2026-12-10" },
 ];
 
 export const organizationJsonLd = {
