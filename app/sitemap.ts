@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         route.path === "/"
           ? `${SITE.url}/`
           : `${SITE.url}${route.path}`,
-      lastModified: updated,
+      lastModified: route.lastModified ?? updated,
       changeFrequency: "monthly" as const,
       priority: route.priority,
     })),
