@@ -5,6 +5,17 @@ import { JsonLd } from "@/components/JsonLd";
 import { SplitHero } from "@/components/SplitHero";
 import { fractionalGroups, practices, type Practice } from "@/lib/site";
 
+function practiceHeading(title: string): ReactNode {
+  const breakAt = title.indexOf(" & ");
+  if (breakAt === -1) return title;
+  return (
+    <>
+      {title.slice(0, breakAt + 2)}
+      <br className="sm:hidden" /> {title.slice(breakAt + 3)}
+    </>
+  );
+}
+
 export function PracticeView({
   practice,
   children,
@@ -16,6 +27,8 @@ export function PracticeView({
 }) {
   const others = practices.filter((item) => item.slug !== practice.slug);
   const url = `https://micap.pro/${practice.slug}/`;
+  const formalTitle = practice.formalTitle ?? practice.title;
+  const heading = practiceHeading(formalTitle);
   const offered =
     practice.slug === "fractional"
       ? fractionalGroups.map((group, groupIndex) => ({
@@ -66,7 +79,7 @@ export function PracticeView({
             {
               "@type": "ListItem",
               position: 2,
-              name: practice.title,
+              name: formalTitle,
               item: url,
             },
           ],
@@ -76,8 +89,8 @@ export function PracticeView({
         data={{
           "@context": "https://schema.org",
           "@type": "Service",
-          name: practice.title,
-          serviceType: practice.title,
+          name: formalTitle,
+          serviceType: formalTitle,
           url,
           description: practice.description,
           provider: {
@@ -88,7 +101,7 @@ export function PracticeView({
           areaServed: "Worldwide",
           hasOfferCatalog: {
             "@type": "OfferCatalog",
-            name: practice.title,
+            name: formalTitle,
             itemListElement: offered,
           },
         }}
@@ -96,7 +109,12 @@ export function PracticeView({
       {hero ?? (
         <SplitHero
           eyebrow={practice.eyebrow}
-          title={practice.title}
+          title={heading}
+          titleClassName={
+            practice.formalTitle
+              ? "mt-6 max-w-full text-balance font-display text-[2.05rem] font-medium leading-[1.05] tracking-tight sm:max-w-[18ch] sm:text-5xl lg:text-[3.35rem]"
+              : undefined
+          }
           lede={practice.lede}
           mediaKey={practice.media}
         >

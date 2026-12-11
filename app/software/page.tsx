@@ -4,8 +4,10 @@ import { practiceBySlug } from "@/lib/site";
 
 const practice = practiceBySlug.software;
 
+const formalTitle = practice.formalTitle ?? practice.title;
+
 export const metadata = pageMetadata({
-  title: practice.title,
+  title: formalTitle,
   description: practice.description,
   path: "/software/",
 });
@@ -25,8 +27,9 @@ export default function SoftwarePage() {
             <p className="mt-5 max-w-prose text-base leading-relaxed text-cream/80">
               Micap AI, at micap.ai, is the sister company and the AI
               engineering firm. Product builds, applied AI, and lab work live
-              there. This division is the consulting side: what to build, how
-              to structure it, and whether the plan in front of you is sound.
+              there. AI Engineering & Software Development is the consulting side: what to
+              build, how to structure it, and whether the plan in front of you
+              is sound.
             </p>
           </div>
           <div className="lg:col-span-5">
