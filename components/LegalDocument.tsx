@@ -1,19 +1,10 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
-import { CONTACT_EMAIL, practiceBySlug } from "@/lib/site";
+import type { Inline, LegalBlock, LegalSectionData } from "@/lib/legal-content";
+import { legalPracticeList, legalPracticeNames } from "@/lib/legal";
+import { CONTACT_EMAIL } from "@/lib/site";
 
-export const legalPracticeNames = [
-  "AI & Software Development",
-  practiceBySlug.business.title,
-  practiceBySlug.fractional.title,
-  "Owner\u2019s Representation",
-  practiceBySlug["real-estate"].title,
-] as const;
-
-export function legalPracticeList() {
-  const names = [...legalPracticeNames];
-  const last = names.pop();
-  return `${names.join(", ")}, and ${last}`;
-}
+export { legalPracticeList, legalPracticeNames };
 
 export function EmailLink({ children }: { children?: ReactNode }) {
   return (
@@ -50,6 +41,62 @@ export function LegalDocument({
       </header>
       <div className="mt-4 max-w-prose">{children}</div>
     </article>
+  );
+}
+
+function InlineView({ part }: { part: Inline }) {
+  if (part.kind === "text") return part.text;
+  if (part.kind === "strong") {
+    return <span className="font-medium text-ink">{part.text}</span>;
+  }
+  if (part.kind === "email") return <EmailLink />;
+  const href = part.page === "privacy" ? "/privacy/" : "/terms/";
+  return (
+    <Link href={href} className="font-medium text-brass">
+      {part.label}
+    </Link>
+  );
+}
+
+function BlockView({ block }: { block: LegalBlock }) {
+  if (block.kind === "ul") {
+    return (
+      <ul className="list-disc space-y-2 pl-5">
+        {block.items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    );
+  }
+  if (block.kind === "address") {
+    return (
+      <address className="not-italic">
+        Micap LLC
+        <br />
+        <EmailLink />
+      </address>
+    );
+  }
+  return (
+    <p>
+      {block.parts.map((part, index) => (
+        <InlineView key={index} part={part} />
+      ))}
+    </p>
+  );
+}
+
+export function LegalBlocks({ sections }: { sections: LegalSectionData[] }) {
+  return (
+    <>
+      {sections.map((section) => (
+        <LegalSection key={section.title} title={section.title}>
+          {section.blocks.map((block, index) => (
+            <BlockView key={index} block={block} />
+          ))}
+        </LegalSection>
+      ))}
+    </>
   );
 }
 

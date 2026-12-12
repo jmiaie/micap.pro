@@ -2,14 +2,13 @@ import Link from "next/link";
 import { InquiryBand } from "@/components/InquiryBand";
 import { SplitHero } from "@/components/SplitHero";
 import { boardroomSrcSet } from "@/lib/boardroomPhotos";
+import { homeCopy, inquiryBand } from "@/lib/page-copy";
 import { pageMetadata } from "@/lib/metadata";
 import { firmCapabilities, media, practices, whyMicap } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title:
-    "Micap LLC — Consulting for software, business, construction, and real estate",
-  description:
-    "Micap LLC is a multinational business and technology consultancy. Five practices: fractional executive services, software, business, construction, and real estate, for enterprise clients.",
+  title: homeCopy.metaTitle,
+  description: homeCopy.metaDescription,
   path: "/",
 });
 
@@ -20,25 +19,25 @@ export default function HomePage() {
         eyebrow="Micap LLC"
         title={
           <>
-            Five practices.
+            {homeCopy.titleLines[0]}
             <br />
-            One standard of judgment.
+            {homeCopy.titleLines[1]}
           </>
         }
-        lede="Micap is a multinational business and technology consultancy. Fractional executive services, software, business, construction, and real estate for enterprise clients, with our practice leads on the work."
+        lede={homeCopy.lede}
         mediaKey="home"
       >
         <a
           href="#divisions"
           className="inline-flex min-h-12 items-center bg-cream px-5 text-sm font-semibold text-ink hover:bg-white"
         >
-          The five divisions
+          {homeCopy.divisionsCta}
         </a>
         <Link
           href="/contact/"
           className="inline-flex min-h-12 items-center border border-cream/30 px-5 text-sm font-semibold text-cream hover:border-cream"
         >
-          Start a conversation
+          {inquiryBand.cta}
         </Link>
       </SplitHero>
 
@@ -48,11 +47,10 @@ export default function HomePage() {
       >
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <h2 className="max-w-xl font-display text-4xl font-medium tracking-tight text-ink sm:text-5xl">
-            Five divisions.
+            {homeCopy.divisionsHeading}
           </h2>
           <p className="max-w-sm text-base leading-relaxed text-muted">
-            Each practice is a way into the same firm. Start with the decision
-            you actually have.
+            {homeCopy.divisionsIntro}
           </p>
         </div>
         <ul className="mt-12 grid gap-6 md:grid-cols-2">
@@ -114,7 +112,7 @@ export default function HomePage() {
                     {practice.card}
                   </p>
                   <p className="mt-6 text-sm font-semibold text-ink">
-                    View the practice
+                    {homeCopy.viewPractice}
                   </p>
                 </div>
               </li>
@@ -126,7 +124,7 @@ export default function HomePage() {
       <section className="border-t border-line bg-panel">
         <div className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
           <h2 className="max-w-xl font-display text-4xl font-medium tracking-tight text-ink sm:text-5xl">
-            Why clients call Micap
+            {homeCopy.whyHeading}
           </h2>
           <ol className="mt-12 border-t border-line">
             {whyMicap.map((item) => (
@@ -153,22 +151,19 @@ export default function HomePage() {
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="text-xs font-semibold uppercase tracking-eyebrow text-brass">
-              The practice
+              {homeCopy.practiceEyebrow}
             </p>
             <h2 className="mt-4 font-display text-4xl font-medium tracking-tight text-ink sm:text-5xl">
-              What the firm brings
+              {homeCopy.bringsHeading}
             </h2>
             <p className="mt-6 max-w-prose text-base leading-relaxed text-muted">
-              Five practices in one firm: fractional executive services,
-              software, business, construction, and real estate. The figures
-              below describe the scale of work our consultants draw on. They
-              are not a client roster.
+              {homeCopy.bringsBody}
             </p>
             <Link
               href="/about/"
               className="mt-8 inline-flex min-h-12 items-center border border-ink px-5 text-sm font-semibold text-ink hover:bg-ink hover:text-cream"
             >
-              About the firm
+              {homeCopy.aboutCta}
             </Link>
           </div>
           <dl className="lg:col-span-7">
