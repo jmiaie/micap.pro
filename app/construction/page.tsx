@@ -1,16 +1,9 @@
 import { PracticeView } from "@/components/PracticeView";
+import { constructionScale } from "@/lib/page-copy";
 import { pageMetadata } from "@/lib/metadata";
 import { practiceBySlug } from "@/lib/site";
 
 const practice = practiceBySlug.construction;
-
-const figures = [
-  { value: "$3 billion+", label: "Class A+ multifamily portfolio" },
-  { value: "$250M+", label: "Project size" },
-  { value: "$25M+", label: "Annual spend" },
-  { value: "3,600+", label: "Units in the program" },
-  { value: "30+", label: "Commercial doors" },
-];
 
 export const metadata = pageMetadata({
   title: practice.title,
@@ -24,17 +17,13 @@ export default function ConstructionPage() {
       <section className="border-y border-line bg-bg">
         <div className="mx-auto max-w-page px-6 py-16 sm:px-10">
           <h2 className="font-display text-3xl font-medium tracking-tight text-ink sm:text-4xl">
-            Scale of the work
+            {constructionScale.heading}
           </h2>
           <p className="mt-4 max-w-prose text-base leading-relaxed text-muted">
-            Experience on a Class A+ multifamily portfolio of over $3
-            billion. Project size is over $250 million. Annual spend on that
-            portfolio is over $25 million. The same portfolio includes 30+
-            commercial doors. These figures describe practice capability.
-            They are not a client roster.
+            {constructionScale.body}
           </p>
           <dl className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-            {figures.map((figure) => (
+            {constructionScale.figures.map((figure) => (
               <div key={figure.value} className="border-t border-line pt-4">
                 <dt className="font-display text-4xl font-medium text-ink">
                   {figure.value}

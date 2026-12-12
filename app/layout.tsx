@@ -54,6 +54,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="describedby" href="/llms.txt" type="text/markdown" />
+      </head>
       <body className="min-h-screen bg-bg font-sans text-ink antialiased">
         <a
           href="#main"
