@@ -34,7 +34,7 @@ These figures describe the experience our practices draw on across one portfolio
 - $250M+: Project size
 - $25M+: Annual spend
 - 3,600+: Units in the program
-- 30+: Commercial doors
+- Class A: Retail Spaces
 
 ## A question we can help answer
 

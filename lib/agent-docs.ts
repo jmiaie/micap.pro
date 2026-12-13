@@ -28,7 +28,7 @@ const PORTFOLIO_FIGURES = [
   ["$250M+", "Project size"],
   ["$25M+", "Annual spend"],
   ["3,600+", "Units in the program"],
-  ["30+", "Commercial doors"],
+  ["Class A", "Retail Spaces"],
 ] as const;
 
 const SOFTWARE_ANCHORS = ["ai", "apps", "automation", "integrations"] as const;
