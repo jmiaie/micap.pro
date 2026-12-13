@@ -2,6 +2,7 @@ import { BoardroomHero } from "@/components/BoardroomHero";
 import { PracticeView } from "@/components/PracticeView";
 import { boardroomSrcSet } from "@/lib/boardroomPhotos";
 import { pageMetadata } from "@/lib/metadata";
+import { fractionalClusters } from "@/lib/page-copy";
 import { fractionalGroups, practiceBySlug } from "@/lib/site";
 
 const practice = practiceBySlug.fractional;
@@ -41,19 +42,16 @@ export default function FractionalPage() {
       >
         <div className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
           <p className="text-xs font-semibold uppercase tracking-eyebrow text-brass">
-            Three clusters
+            {fractionalClusters.kicker}
           </p>
           <h2 className="mt-4 max-w-3xl font-display text-3xl font-medium tracking-tight text-ink sm:text-4xl">
-            Fractional Executive Services
+            {practice.title}
           </h2>
           <p className="mt-4 max-w-prose font-medium leading-relaxed text-ink">
-            Fractional C-suite leadership: CEO, CFO, COO, CTO, CAIO, CMO/GTM, and CXO.
+            {fractionalClusters.lead}
           </p>
           <p className="mt-4 max-w-prose text-base leading-relaxed text-muted">
-            Our executives step into the seat and run it. The scope is a defined
-            slice of leadership — chief executive, finance, operations,
-            technology, AI, go-to-market, or experience — for enterprise and growth-stage
-            clients. The engagement has a cadence, a written brief, and an end.
+            {practice.lede}
           </p>
           <div className="mt-14 space-y-14">
             {fractionalGroups.map((group) => (

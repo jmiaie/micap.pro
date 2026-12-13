@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { inquiryBand } from "@/lib/page-copy";
 import { CONTACT_EMAIL } from "@/lib/site";
 
 type Props = {
@@ -7,8 +8,8 @@ type Props = {
 };
 
 export function InquiryBand({
-  title = "Tell us what you are deciding.",
-  body = "A short note is enough. It reaches the practice.",
+  title = inquiryBand.title,
+  body = inquiryBand.body,
 }: Props) {
   return (
     <section className="bg-ink text-cream">
@@ -24,7 +25,7 @@ export function InquiryBand({
             href="/contact/"
             className="inline-flex min-h-12 items-center bg-cream px-5 text-sm font-semibold text-ink hover:bg-white"
           >
-            Start a conversation
+            {inquiryBand.cta}
           </Link>
           <a
             href={`mailto:${CONTACT_EMAIL}`}

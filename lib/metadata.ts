@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { markdownHref } from "@/lib/markdown-path";
 
 const image = {
   url: "/og.png",
@@ -20,7 +21,12 @@ export function pageMetadata({
   return {
     title: path === "/" ? { absolute: title } : title,
     description,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      types: {
+        "text/markdown": markdownHref(path),
+      },
+    },
     openGraph: {
       title,
       description,

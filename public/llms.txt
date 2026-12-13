@@ -1,0 +1,24 @@
+# Micap LLC
+
+> Micap LLC is a multinational business and technology consultancy. Five practices — fractional executive services, software, business, construction, and real estate — for enterprise clients.
+
+Write to info@micap.pro. Software lab work and AI engineering sit with the sister firm, Micap AI. Micap LLC is the consulting firm.
+
+## Practices
+
+- [Fractional Executive Services](/fractional.md): Fractional Executive Services from Micap LLC. Fractional C-suite leadership: CEO, CFO, COO, CTO, CAIO, CMO/GTM, and CXO. Our executives step into the seat and run it.
+- [Software Development & Digital Transformations](/software.md): Software Development & Digital Transformations from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.
+- [Business Consulting](/business.md): Business consulting from Micap LLC for enterprise and growth-stage clients. Interim leadership, board and investor work, operating cadence, and capital planning.
+- [Construction Services](/construction.md): Construction Services from Micap LLC. Construction management, value engineering, and cost-overrun prevention.
+- [Real Estate Advising & Strategy](/real-estate.md): Real Estate Advising & Strategy from Micap LLC. Owner’s representation, capital, acquisitions, and value-add for enterprise and private owners.
+
+## Firm
+
+- [Home](/index.md): Micap LLC is a multinational business and technology consultancy. Five practices: fractional executive services, software, business, construction, and real estate, for enterprise clients.
+- [About](/about.md): Micap LLC is a multinational business and technology consultancy. Fractional executive services, software, business, construction, and real estate for enterprise clients.
+- [Contact](/contact.md): Contact Micap LLC at info@micap.pro about software, business, construction, or real estate consulting.
+
+## Optional
+
+- [Privacy Policy](/privacy.md): Privacy Policy for Micap LLC. How we handle information from web forms, booking calendars, phone calls, and text messages, and how to opt out or request deletion.
+- [Terms of Service](/terms.md): Terms of Service for the Micap LLC website and text message program, including appointment confirmations, reminders, inquiry replies, and how to opt out.

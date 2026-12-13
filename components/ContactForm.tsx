@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { contactFormCopy } from "@/lib/page-copy";
 import { CONTACT_EMAIL, practices } from "@/lib/site";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
@@ -19,11 +20,11 @@ export function ContactForm() {
     const message = String(data.get("message") || "").trim();
 
     const next: Errors = {};
-    if (!name) next.name = "Enter your name.";
+    if (!name) next.name = contactFormCopy.nameError;
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      next.email = "Enter a valid email address.";
+      next.email = contactFormCopy.emailError;
     }
-    if (!message) next.message = "Tell us what you are deciding.";
+    if (!message) next.message = contactFormCopy.messageError;
 
     if (Object.keys(next).length > 0) {
       event.preventDefault();
@@ -39,7 +40,7 @@ export function ContactForm() {
       `Name: ${name}`,
       `Email: ${email}`,
       organization ? `Organization: ${organization}` : null,
-      `Division: ${division || "Not sure yet"}`,
+      `Division: ${division || contactFormCopy.unsure}`,
       "",
       message,
     ]
@@ -61,7 +62,7 @@ export function ContactForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <Field
           id="name"
-          label="Name"
+          label={contactFormCopy.name}
           name="name"
           autoComplete="name"
           required
@@ -69,7 +70,7 @@ export function ContactForm() {
         />
         <Field
           id="email"
-          label="Email"
+          label={contactFormCopy.email}
           name="email"
           type="email"
           autoComplete="email"
@@ -79,22 +80,22 @@ export function ContactForm() {
       </div>
       <Field
         id="organization"
-        label="Organization"
+        label={contactFormCopy.organization}
         name="organization"
         autoComplete="organization"
         optional
       />
       <div>
         <label htmlFor="division" className="text-sm font-medium text-ink">
-          Division
+          {contactFormCopy.division}
         </label>
         <select
           id="division"
           name="division"
-          defaultValue="Not sure yet"
+          defaultValue={contactFormCopy.unsure}
           className="mt-2 w-full min-h-12 border border-line bg-panel px-3 text-base text-ink"
         >
-          <option>Not sure yet</option>
+          <option>{contactFormCopy.unsure}</option>
           {practices.map((practice) => (
             <option key={practice.slug}>{practice.nav}</option>
           ))}
@@ -102,7 +103,7 @@ export function ContactForm() {
       </div>
       <div>
         <label htmlFor="message" className="text-sm font-medium text-ink">
-          What you are deciding
+          {contactFormCopy.deciding}
           <span className="text-brass"> *</span>
         </label>
         <textarea
@@ -125,21 +126,20 @@ export function ContactForm() {
           type="submit"
           className="inline-flex min-h-12 items-center justify-center bg-ink px-5 text-sm font-semibold text-cream hover:bg-ink/90"
         >
-          Open email to send
+          {contactFormCopy.submit}
         </button>
         <p className="text-sm text-faint">
-          This opens your email app. Nothing is stored on the site.
+          {contactFormCopy.hint}
         </p>
       </div>
       {Object.keys(errors).length > 0 ? (
         <p role="alert" className="text-sm text-danger">
-          Check the fields above before sending.
+          {contactFormCopy.formError}
         </p>
       ) : null}
       {sent ? (
         <p role="status" className="text-sm text-muted">
-          Your email app should open with this message. If it does not, write
-          to{" "}
+          {contactFormCopy.sentBefore}{" "}
           <a className="font-medium text-brass" href={`mailto:${CONTACT_EMAIL}`}>
             {CONTACT_EMAIL}
           </a>

@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { InquiryBand } from "@/components/InquiryBand";
 import { JsonLd } from "@/components/JsonLd";
 import { SplitHero } from "@/components/SplitHero";
+import { practiceCtas } from "@/lib/page-copy";
 import { fractionalGroups, practices, type Practice } from "@/lib/site";
 
 export function PracticeView({
@@ -104,13 +105,13 @@ export function PracticeView({
             href="/contact/"
             className="inline-flex min-h-12 items-center bg-cream px-5 text-sm font-semibold text-ink hover:bg-white"
           >
-            Discuss this work
+            {practiceCtas.discuss}
           </Link>
           <Link
             href="/#divisions"
             className="inline-flex min-h-12 items-center border border-cream/30 px-5 text-sm font-semibold text-cream hover:border-cream"
           >
-            All divisions
+            {practiceCtas.allDivisions}
           </Link>
         </SplitHero>
       )}
@@ -119,7 +120,7 @@ export function PracticeView({
         <section className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
           <div className="max-w-2xl">
             <h2 className="font-display text-3xl font-medium tracking-tight text-ink sm:text-4xl">
-              What the work covers
+              {practiceCtas.covers}
             </h2>
           </div>
           <ol className="mt-10 border-t border-line">
@@ -171,7 +172,7 @@ export function PracticeView({
       <section className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
         <div className="grid gap-8 lg:grid-cols-12">
           <h2 className="font-display text-3xl font-medium tracking-tight text-ink lg:col-span-4">
-            Background
+            {practiceCtas.background}
           </h2>
           <div className="max-w-prose space-y-4 text-base leading-relaxed text-muted lg:col-span-8">
             {practice.background.map((paragraph) => (
@@ -184,7 +185,7 @@ export function PracticeView({
       <section className="border-t border-line">
         <div className="mx-auto max-w-page px-6 py-16 sm:px-10">
           <h2 className="font-display text-3xl font-medium tracking-tight text-ink">
-            The other divisions
+            {practiceCtas.others}
           </h2>
           <ul className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             {others.map((item) => (

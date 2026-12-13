@@ -1,4 +1,5 @@
 import { PracticeView } from "@/components/PracticeView";
+import { realEstateFocus } from "@/lib/page-copy";
 import { pageMetadata } from "@/lib/metadata";
 import { practiceBySlug } from "@/lib/site";
 
@@ -16,23 +17,10 @@ export default function RealEstatePage() {
       <section className="border-y border-line">
         <div className="mx-auto max-w-page px-6 py-16 sm:px-10">
           <h2 className="font-display text-3xl font-medium tracking-tight text-ink sm:text-4xl">
-            Capital, acquisitions, value-add
+            {realEstateFocus.heading}
           </h2>
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
-          {[
-            {
-              title: "Capital",
-              body: "What the work costs, when it has to be spent, and what can wait without damaging the asset.",
-            },
-            {
-              title: "Acquisitions",
-              body: "A read of basis and condition before the price becomes a plan you have to live with.",
-            },
-            {
-              title: "Value-add",
-              body: "Improvements scoped the way they will actually be built, including work done while a property is occupied.",
-            },
-          ].map((item) => (
+          {realEstateFocus.items.map((item) => (
             <div key={item.title}>
               <h3 className="font-display text-3xl font-medium text-ink">
                 {item.title}
