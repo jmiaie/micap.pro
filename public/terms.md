@@ -6,7 +6,7 @@ Effective December 10, 2026
 
 ## The website
 
-Micap LLC operates this website. The site describes our practices: AI & Software Development, Business Consulting, Fractional Executive Services, Owner’s Representation, and Real Estate Advising & Strategy. Material on the site is general information about the firm. It is not an offer of securities and not a brokerage solicitation. It is not legal, tax, accounting, or investment advice.
+Micap LLC operates this website. The site describes our practices: AI Engineering & Software Development, Business Consulting, Fractional Executive Services, and Built Environment & Real Estate Services. Material on the site is general information about the firm. It is not an offer of securities and not a brokerage solicitation. It is not legal, tax, accounting, or investment advice.
 
 ## Engagements
 
@@ -23,6 +23,8 @@ The text, design, and other materials on the site belong to Micap LLC or are use
 ## Text messages
 
 The program name is Micap LLC.
+
+No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.
 
 Messages are appointment confirmations and reminders, replies to inquiries, and service updates. We send text messages only to people who opt in. You opt in by giving us a mobile number and agreeing to receive texts, for example on a web form or a booking calendar.
 

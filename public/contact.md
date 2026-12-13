@@ -1,24 +1,39 @@
-# Start with the decision.
+# Contact
 
-> Write to the firm. A few sentences on the asset, the project, or the system — and the question you need answered — are enough to begin.
+> Contact Micap LLC at info@micap.pro to discuss a project or request a discovery call with our advisory team.
+
+Start a conversation.
+
+Tell us about the project, the challenge you face and what you want to accomplish. A short description is enough to start.
 
 [info@micap.pro](mailto:info@micap.pro)
 
-## Write directly
+This form prepares an email in your own mail app. The site does not store your message. Please leave out confidential details.
 
-The address is [info@micap.pro](mailto:info@micap.pro). The form composes that email in your own mail app. The site does not store the message and does not use a third-party form service.
+## How can we help?
+
+- Discuss a project
+
+- Request a discovery call
+
+A discovery request can include preferred times and a time zone. It does not reserve a time or opt you into texts.
+
+Query parameters on /contact/ preselect the request and practice. `request=call` selects a discovery call. `practice` accepts software, business, fractional, construction, real-estate, or construction-real-estate. Construction and real estate both select Built Environment & Real Estate Services.
+
+## Fields
 
 - Name
+
 - Email
+
 - Organization (optional)
-- Division: Not sure yet; Fractional Executive Services; Software Development & Digital Transformations; Business; Construction Services; Real Estate Advising & Strategy
-- What you are deciding
 
-Open email to send. This opens your email app. Nothing is stored on the site.
+- Practice: Not sure yet; AI & Software Dev; Business Consulting; Fractional Executive Services; Built Environment & Real Estate Services
 
-## Useful to include
+- How can Micap help with your project?
 
-- Which division the question belongs to, if you know.
-- The asset, project, or system, in a sentence.
-- The decision you have to make, and when.
-- Where the asset or the team sits. We advise enterprise clients across markets.
+- Preferred times and time zone, when a discovery call is requested
+
+Review and send the draft in your mail app. If the mail app does not open, the page shows a copy to paste into an email to info@micap.pro. Nothing is sent by the site.
+
+See the [Privacy Policy](/privacy/) and [Terms of Service](/terms/).

@@ -1,11 +1,24 @@
 import type { MetadataRoute } from "next";
-import { routes } from "@/lib/site";
+import { routes, SITE } from "@/lib/site";
+
+const meta: Record<string, { priority: number; lastModified?: string }> = {
+  "/": { priority: 1, lastModified: "2026-12-13" },
+  "/software/": { priority: 0.8, lastModified: "2026-12-13" },
+  "/business/": { priority: 0.8, lastModified: "2026-12-13" },
+  "/fractional/": { priority: 0.8, lastModified: "2026-12-13" },
+  "/construction/": { priority: 0.8, lastModified: "2026-12-13" },
+  "/real-estate/": { priority: 0.8, lastModified: "2026-12-13" },
+  "/about/": { priority: 0.6, lastModified: "2026-12-13" },
+  "/contact/": { priority: 0.6, lastModified: "2026-12-13" },
+  "/privacy/": { priority: 0.3, lastModified: "2026-12-10" },
+  "/terms/": { priority: 0.3, lastModified: "2026-12-10" },
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map((route) => ({
-    url: route.path === "/" ? "https://micap.pro/" : `https://micap.pro${route.path}`,
-    lastModified: route.lastModified ?? "2026-11-24",
+  return routes.map((path) => ({
+    url: path === "/" ? `${SITE.url}/` : `${SITE.url}${path}`,
+    lastModified: meta[path]?.lastModified ?? "2026-12-13",
     changeFrequency: "monthly",
-    priority: route.priority,
+    priority: meta[path]?.priority ?? 0.5,
   }));
 }

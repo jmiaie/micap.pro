@@ -1,107 +1,64 @@
-import Link from "next/link";
-import { InquiryBand } from "@/components/InquiryBand";
-import { SplitHero } from "@/components/SplitHero";
-import { aboutCopy } from "@/lib/page-copy";
+import { practices, propertyPractice } from "@/lib/site";
+import { Arrow, Figures, Inquiry, PropertyLinks } from "@/components/Frame";
 import { pageMetadata } from "@/lib/metadata";
-import { CONTACT_EMAIL, firmCapabilities, practices } from "@/lib/site";
-
 export const metadata = pageMetadata({
-  title: "About",
-  description: aboutCopy.metaDescription,
+  title: "Our firm",
+  description:
+    "Micap LLC is a consulting firm with four practices and experience in healthcare, manufacturing, real estate and the built environment.",
   path: "/about/",
 });
-
-export default function AboutPage() {
+export default function About() {
   return (
     <>
-      <SplitHero
-        eyebrow={aboutCopy.eyebrow}
-        title={aboutCopy.title}
-        lede={aboutCopy.lede}
-        mediaKey="about"
-      />
-
-      <section className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
-        <div className="grid gap-10 lg:grid-cols-12">
-          <h2 className="font-display text-3xl font-medium tracking-tight text-ink sm:text-4xl lg:col-span-4">
-            {aboutCopy.organizedHeading}
-          </h2>
-          <div className="max-w-prose space-y-4 text-base leading-relaxed text-muted lg:col-span-8">
-            <p>{aboutCopy.organizedFirst}</p>
+      <section className="inner">
+        <div className="wrap split">
+          <div>
+            <p className="label">Our firm</p>
+            <h1>About Micap LLC</h1>
             <p>
-              {aboutCopy.sisterBefore}
-              <a
-                href={aboutCopy.sisterHref}
-                className="font-medium text-brass"
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                {aboutCopy.sisterName}
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-              {aboutCopy.sisterAfter}
+              Micap LLC is a consulting firm with four practices. We build
+              software, improve business operations, provide fractional
+              executive support and manage capital projects for property owners.
+              Our industry experience also includes healthcare and
+              manufacturing.
             </p>
-            <p>{aboutCopy.roster}</p>
+            <a className="btn light" href="/contact/">
+              Contact Micap <Arrow direction="up" />
+            </a>
           </div>
+          <img
+            src="/media/about-1600.webp"
+            alt="Aerial view of a lakefront neighborhood in Irvine"
+            width="900"
+            height="800"
+          />
         </div>
       </section>
-
-      <section className="border-t border-line bg-panel">
-        <div className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
-          <div className="grid gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-4">
-              <h2 className="font-display text-4xl font-medium tracking-tight text-ink">
-                {aboutCopy.capabilityHeading}
-              </h2>
-              <p className="mt-4 text-sm leading-relaxed text-muted">
-                {aboutCopy.writeTo}{" "}
-                <a
-                  className="font-medium text-brass"
-                  href={`mailto:${CONTACT_EMAIL}`}
-                >
-                  {CONTACT_EMAIL}
-                </a>
-                .
-              </p>
-            </div>
-            <dl className="lg:col-span-8">
-              {firmCapabilities.map((fact) => (
-                <div key={fact.term} className="border-t border-line py-5">
-                  <dt className="text-sm font-semibold text-ink">{fact.term}</dt>
-                  <dd className="mt-2 max-w-prose text-sm leading-relaxed text-muted">
-                    {fact.detail}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-20">
-        <h2 className="font-display text-3xl font-medium tracking-tight text-ink">
-          {aboutCopy.divisionsHeading}
-        </h2>
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-          {practices.map((practice) => (
-            <li key={practice.slug}>
-              <Link
-                href={`/${practice.slug}/`}
-                className="flex h-full flex-col border border-line p-6 hover:border-ink"
-              >
-                <span className="text-xs font-semibold uppercase tracking-eyebrow text-brass">
-                  {practice.index}
-                </span>
-                <span className="mt-3 text-balance font-display text-2xl font-medium leading-tight text-ink">
-                  {practice.title}
-                </span>
-              </Link>
-            </li>
+      <section className="wrap pad listing">
+        <h2>Firm capabilities</h2>
+        <div>
+          {practices.map((p, i) => (
+            <section key={p.slug}>
+              <span>0{i + 1}</span>
+              <div>
+                <h3>
+                  {p.slug === propertyPractice.slug ? (
+                    p.title
+                  ) : (
+                    <a href={"/" + p.slug + "/"}>
+                      {p.title} <Arrow direction="up" />
+                    </a>
+                  )}
+                </h3>
+                <p>{p.card}</p>
+                {p.slug === propertyPractice.slug && <PropertyLinks />}
+              </div>
+            </section>
           ))}
-        </ul>
+        </div>
       </section>
-
-      <InquiryBand />
+      <Figures />
+      <Inquiry />
     </>
   );
 }

@@ -1,216 +1,99 @@
-import Link from "next/link";
-import type { ReactNode } from "react";
-import { InquiryBand } from "@/components/InquiryBand";
-import { JsonLd } from "@/components/JsonLd";
-import { SplitHero } from "@/components/SplitHero";
-import { practiceCtas } from "@/lib/page-copy";
-import { fractionalGroups, practices, type Practice } from "@/lib/site";
-
-export function PracticeView({
-  practice,
-  children,
-  hero,
-}: {
-  practice: Practice;
-  children?: ReactNode;
-  hero?: ReactNode;
-}) {
-  const others = practices.filter((item) => item.slug !== practice.slug);
-  const url = `https://micap.pro/${practice.slug}/`;
-  const offered =
-    practice.slug === "fractional"
-      ? fractionalGroups.map((group, groupIndex) => ({
-          "@type": "ListItem",
-          position: groupIndex + 1,
-          item: {
-            "@type": "Service",
-            name: group.title,
-            description: group.framing,
-            hasOfferCatalog: {
-              "@type": "OfferCatalog",
-              name: group.title,
-              itemListElement: group.roles.map((role, roleIndex) => ({
-                "@type": "ListItem",
-                position: roleIndex + 1,
-                item: {
-                  "@type": "Service",
-                  name: role.title,
-                  description: role.body,
-                },
-              })),
-            },
-          },
-        }))
-      : practice.covers.map((item, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          item: {
-            "@type": "Service",
-            name: item.title,
-            description: item.body,
-          },
-        }));
-
+import { Arrow, Figures, Inquiry } from "./Frame";
+import { practices, propertyPractice, type Service } from "@/lib/site";
+export function PracticeView({ practice: p }: { practice: Service }) {
+  const shared = p.slug === "construction" || p.slug === "real-estate";
+  const sibling = propertyPractice.links.find((link) => link.slug !== p.slug);
+  const url = "/contact/?practice=" + p.slug;
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            {
-              "@type": "ListItem",
-              position: 1,
-              name: "Home",
-              item: "https://micap.pro/",
-            },
-            {
-              "@type": "ListItem",
-              position: 2,
-              name: practice.title,
-              item: url,
-            },
-          ],
-        }}
-      />
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Service",
-          name: practice.title,
-          serviceType: practice.title,
-          url,
-          description: practice.description,
-          provider: {
-            "@type": "Organization",
-            name: "Micap LLC",
-            url: "https://micap.pro",
-          },
-          areaServed: "Worldwide",
-          hasOfferCatalog: {
-            "@type": "OfferCatalog",
-            name: practice.title,
-            itemListElement: offered,
-          },
-        }}
-      />
-      {hero ?? (
-        <SplitHero
-          eyebrow={practice.eyebrow}
-          title={practice.title}
-          lede={practice.lede}
-          mediaKey={practice.media}
-        >
-          <Link
-            href="/contact/"
-            className="inline-flex min-h-12 items-center bg-cream px-5 text-sm font-semibold text-ink hover:bg-white"
-          >
-            {practiceCtas.discuss}
-          </Link>
-          <Link
-            href="/#divisions"
-            className="inline-flex min-h-12 items-center border border-cream/30 px-5 text-sm font-semibold text-cream hover:border-cream"
-          >
-            {practiceCtas.allDivisions}
-          </Link>
-        </SplitHero>
-      )}
-
-      {practice.covers.length > 0 ? (
-        <section className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
-          <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-medium tracking-tight text-ink sm:text-4xl">
-              {practiceCtas.covers}
-            </h2>
+      <section className="inner">
+        <div className="wrap split">
+          <div>
+            <a
+              href={shared ? "/#construction-real-estate" : "/#divisions"}
+              className="label"
+            >
+              {shared
+                ? propertyPractice.title
+                : "Our practices / " +
+                  String(
+                    practices.findIndex((item) => item.slug === p.slug) + 1,
+                  ).padStart(2, "0")}
+            </a>
+            <h1>{p.title}</h1>
+            <p>{p.lede}</p>
+            <a href={url} className="btn light">
+              Discuss your project <Arrow direction="up" />
+            </a>
           </div>
-          <ol className="mt-10 border-t border-line">
-            {practice.covers.map((item, index) => (
-              <li
-                key={item.title}
-                className="grid gap-3 border-b border-line py-8 md:grid-cols-12 md:gap-8"
-              >
-                <p className="font-display text-2xl text-brass md:col-span-2">
-                  {String(index + 1).padStart(2, "0")}
-                </p>
-                <h3 className="font-display text-2xl font-medium text-ink md:col-span-4">
-                  {item.title}
-                </h3>
-                <p className="text-base leading-relaxed text-muted md:col-span-6">
-                  {item.body}
-                </p>
-              </li>
-            ))}
-          </ol>
-        </section>
-      ) : null}
-
-      {children}
-
-      <section className="border-t border-line bg-panel">
-        <div className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
-          <h2 className="max-w-2xl font-display text-3xl font-medium tracking-tight text-ink sm:text-4xl">
-            {practice.approachTitle}
-          </h2>
-          <ol className="mt-10 grid gap-8 md:grid-cols-2">
-            {practice.approach.map((step, index) => (
-              <li key={step.title} className="border-t border-line pt-6">
-                <p className="text-xs font-semibold uppercase tracking-eyebrow text-brass">
-                  {String(index + 1).padStart(2, "0")}
-                </p>
-                <h3 className="mt-3 font-display text-2xl font-medium text-ink">
-                  {step.title}
-                </h3>
-                <p className="mt-3 max-w-prose text-base leading-relaxed text-muted">
-                  {step.body}
-                </p>
-              </li>
-            ))}
-          </ol>
+          <img
+            className={p.slug === "software" ? "server" : undefined}
+            src={"/media/" + p.image}
+            alt={p.alt}
+            width="900"
+            height="800"
+          />
         </div>
       </section>
-
-      <section className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
-        <div className="grid gap-8 lg:grid-cols-12">
-          <h2 className="font-display text-3xl font-medium tracking-tight text-ink lg:col-span-4">
-            {practiceCtas.background}
-          </h2>
-          <div className="max-w-prose space-y-4 text-base leading-relaxed text-muted lg:col-span-8">
-            {practice.background.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
+      <section
+        className="wrap pad listing"
+        id={p.slug === "fractional" ? "fractional-executive-services" : "scope"}
+      >
+        <div>
+          <h2>What we cover</h2>
+          {shared && sibling && (
+            <a className="link sibling" href={"/" + sibling.slug + "/"}>
+              Explore {sibling.label} <Arrow direction="up" />
+            </a>
+          )}
+        </div>
+        <div>
+          {p.covers.map(([title, body], i) => (
+            <section
+              key={title}
+              id={
+                p.slug === "fractional"
+                  ? [
+                      "leadership-operations",
+                      "technology-ai",
+                      "finance-growth",
+                    ][i]
+                  : p.slug === "software"
+                    ? ["ai", "apps", "automation", "integrations"][i]
+                    : undefined
+              }
+            >
+              <span>0{i + 1}</span>
+              <div>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </div>
+            </section>
+          ))}
         </div>
       </section>
-
-      <section className="border-t border-line">
-        <div className="mx-auto max-w-page px-6 py-16 sm:px-10">
-          <h2 className="font-display text-3xl font-medium tracking-tight text-ink">
-            {practiceCtas.others}
-          </h2>
-          <ul className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-            {others.map((item) => (
-              <li key={item.slug}>
-                <Link
-                  href={`/${item.slug}/`}
-                  className="flex h-full flex-col border border-line bg-panel p-6 hover:border-ink"
-                >
-                  <span className="text-xs font-semibold uppercase tracking-eyebrow text-brass">
-                    {item.index}
-                  </span>
-                  <span className="mt-4 text-balance font-display text-2xl font-medium leading-tight text-ink">
-                    {item.nav}
-                  </span>
-                  <span className="mt-3 text-sm leading-relaxed text-muted">
-                    {item.card}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+      {["construction", "real-estate"].includes(p.slug) && <Figures />}
+      <section className="wrap pad split question">
+        <div>
+          <p className="label">A question we can help answer</p>
+          <h2>{p.question}</h2>
+        </div>
+        <div>
+          <p>{p.answer}</p>
+          {p.slug === "real-estate" && (
+            <p>
+              <small>
+                This page is not an offer of securities or a brokerage
+                solicitation.
+              </small>
+            </p>
+          )}
+          <a href="/#divisions" className="link">
+            All practices <Arrow />
+          </a>
         </div>
       </section>
-
-      <InquiryBand />
+      <Inquiry slug={p.slug} />
     </>
   );
 }

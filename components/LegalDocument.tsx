@@ -28,7 +28,7 @@ export function LegalDocument({
   children: ReactNode;
 }) {
   return (
-    <article className="mx-auto max-w-page px-6 py-16 sm:px-10 sm:py-24">
+    <article className="legal wrap pad">
       <header className="max-w-prose">
         <p className="text-xs font-semibold uppercase tracking-eyebrow text-brass">
           {kicker}

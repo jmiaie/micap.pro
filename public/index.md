@@ -1,93 +1,102 @@
-# Five practices. One standard of judgment.
+# Micap LLC | Consulting & Advisory Services
 
-> Micap is a multinational business and technology consultancy. Fractional executive services, software, business, construction, and real estate for enterprise clients, with our practice leads on the work.
+> We build software and deploy AI agents that process requests, update records and flag exceptions for review. Our industry experience spans healthcare, manufacturing, real estate and the built environment.
 
-## Five divisions.
+Custom AI & Software Engineering
 
-Each practice is a way into the same firm. Start with the decision you actually have.
+Agentic Deployment
 
-### 01 Fractional Executive Services
+[Discuss your project](/contact/)
 
-Three clusters of C-suite seats our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM). Scoped to the decision.
+[Try a workflow](/#approach)
 
-[View the practice](/fractional.md)
+## Our consulting practices
 
-### 02 Software Development & Digital Transformations
+[Divisions](/#divisions)
 
-Scoping, architecture, and delivery advice for enterprises deciding what software is worth building.
+### 01 AI Engineering & Software Development
 
-[View the practice](/software.md)
+Build custom applications and deploy AI agents that work across your business systems.
 
-### 03 Business Consulting
+[AI & Software Dev](/software/)
 
-Operating advice for enterprise and growth-stage clients: which efforts run now, which wait, and how people and money are sequenced.
+### 02 Business Consulting
 
-[View the practice](/business.md)
+Map operations, clarify responsibilities and remove bottlenecks.
 
-### 04 Construction Services
+[Business Consulting](/business/)
 
-Construction management, value engineering, and cost-overrun prevention for capital projects.
+### 03 Fractional Executive Services
 
-[View the practice](/construction.md)
+Part-time executive support for operations, technology and change initiatives.
 
-### 05 Real Estate Advising & Strategy
+[Fractional Executive Services](/fractional/)
 
-Owner’s representation, capital, acquisitions, and value-add for owners of portfolios and single assets.
+### 04 Built Environment & Real Estate Services
 
-[View the practice](/real-estate.md)
+Construction management and value engineering for capital projects. Owner’s Representation and acquisition advice for real estate.
 
-## Why clients call Micap
+- [Built Environment](/construction/)
+- [Real Estate](/real-estate/)
 
-### 01 Client-side
+[Built Environment & Real Estate Services](/#construction-real-estate)
 
-Scope, cost, and risk are read from your side of the table. The engagement is there to protect the outcome you are paying for.
+## What we build
 
-### 02 Practice leads
+### AI applications
 
-Our consultants stay on the engagement. The people you meet are the people who do the work.
+Turn documents and messages into structured data your team can review.
 
-### 03 One firm
+[AI applications](/software/#ai)
 
-Construction, capital programs, acquisitions, and software sit in one practice. Useful when a decision touches more than one of them.
+### Agentic Deployment
 
-### 04 Specific
+Connect AI agents to your tools and define which actions need approval.
 
-Recommendations stay tied to the asset, the budget, and the schedule. The writing is as long as the decision requires.
+[Agentic Deployment](/software/#automation)
 
-## What the firm brings
+### Custom software
 
-Five practices in one firm: fractional executive services, software, business, construction, and real estate. The figures below describe the scale of work our consultants draw on. They are not a client roster.
+Build portals, dashboards and integrations around your operations.
 
-[About the firm](/about.md)
+[Custom software](/software/#apps)
 
-### Fractional Executive Services
+## See the agent at work.
 
-Three clusters our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM).
+Fictional simulation · Agentic Deployment
 
-### Software Development & Digital Transformations
+Fictional data, preset rules. Everything stays in this browser. No real payments, approvals, inventory changes, dispatches or messages.
 
-Python, TypeScript, AWS, Terraform, Docker, Kubernetes, and PostgreSQL. Lab and AI engineering sit with sister firm Micap AI.
+### 01 Supplier payment
 
-### Capital programs
+120 billed. Only 96 received. The invoice matches the purchase order. Receiving can’t account for part of it. Only the fully documented balance can return to accounts payable for human review.
 
-Project size over $250 million, and over $25 million in annual spend on that portfolio, across over 3,600 units and 30+ commercial doors.
+### 02 Quality hold
 
-### Construction
+One failed lot. Which orders stop? Trace the failed lot across orders. Pause only the shipments that depend on the failed lot. Inventory remains held for warehouse review.
 
-Construction management, value engineering, and cost-overrun prevention.
+### 03 Field dispatch
 
-### Real estate
+Can the crew finish in one visit? Catch missing parts, unconfirmed access and gaps in crew coverage before anyone makes the trip. No crew is dispatched. Notices stay queued until supervisor approval.
 
-Owner’s representation, capital, acquisitions, and value-add for multifamily and commercial property.
+The simulations are visibly fictional, run only in the browser, and do not send messages or change records.
 
-### Owner’s representation
+[Discuss your workflow](/contact/?request=call&practice=software)
 
-Experience on a Class A+ multifamily portfolio of over $3 billion, from the documents through the field.
+[Request a discovery call](/contact/?request=call&practice=software)
 
-## Tell us what you are deciding.
+## Start with one workflow.
 
-A short note is enough. It reaches the practice.
+Our software process
 
-[Start a conversation](/contact.md)
+Show us a task your team repeats. We’ll map the steps, identify where software can help and agree on what a successful first release should do.
+
+We build a working version for your team to test. Together we check the exceptions, permissions and handoffs before rollout.
+
+[Explore our software services](/software/)
+
+## Discuss your project.
+
+[Request a discovery call](/contact/?request=call)
 
 [info@micap.pro](mailto:info@micap.pro)

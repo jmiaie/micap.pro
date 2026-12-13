@@ -129,6 +129,12 @@ export const privacyPolicy: LegalDoc = {
           ),
         ),
         paragraph(text("We do not sell personal information.")),
+        paragraph(
+          text("Message frequency varies. Message and data rates may apply."),
+        ),
+        paragraph(
+          text("Carriers are not liable for delayed or undelivered messages."),
+        ),
       ],
     },
     {
@@ -268,6 +274,11 @@ export const termsOfService: LegalDoc = {
       title: "Text messages",
       blocks: [
         paragraph(text("The program name is Micap LLC.")),
+        paragraph(
+          text(
+            "No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.",
+          ),
+        ),
         paragraph(
           text(
             "Messages are appointment confirmations and reminders, replies to inquiries, and service updates. We send text messages only to people who opt in. You opt in by giving us a mobile number and agreeing to receive texts, for example on a web form or a booking calendar.",

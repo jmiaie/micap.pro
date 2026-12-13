@@ -1,72 +1,47 @@
-# Software Development & Digital Transformations
+# AI Engineering & Software Development
 
-> Technical counsel for clients who need software judged the way a capital project is judged: scope, risk, and what it will cost to run.
+> We build software around the work your people do. That can mean an AI assistant for field reports, a customer portal or an integration that keeps orders in sync across systems.
 
-[Discuss this work](/contact.md)
+AI Engineering & Software Development by Micap LLC. Custom applications, AI agent deployment, API integrations and workflow automation for enterprises.
 
-## What the work covers
+[Discuss your project](/contact/?practice=software)
 
-### 01 Scope before a build
+## What we cover
 
-A plain account of what the system has to do, what it does not have to do, and which decision the software is supposed to change.
+[Section anchor](/software/#scope)
 
-### 02 Architecture review
+### 01 AI applications
 
-An owner-side read of a TypeScript or Python design: boundaries, data, and the parts that will be expensive to change later.
+Extract key details from incoming documents, search internal knowledge or draft responses for review. We define which actions require human approval and test for missing or conflicting information.
 
-### 03 Cloud and delivery
+[On this page](/software/#ai)
 
-Advisory on AWS, Terraform, Docker, Kubernetes, and PostgreSQL, and oversight when an internal team or a vendor is the one building.
+### 02 Custom software
 
-### 04 A clean handoff
+Build internal tools and customer portals around your operating process. Define what each role can see, edit and approve.
 
-When the work is a product build or applied AI, it belongs with Micap AI, the sister firm. This division decides whether that handoff is the right one.
+[On this page](/software/#apps)
 
-## Sister firm
+### 03 Agentic Deployment
 
-### Micap AI is the Software Lab.
+Deploy AI agents that route requests and update records across your systems. Define access permissions, test exceptions and require approval for sensitive actions.
 
-Micap AI, at micap.ai, is the sister company and the AI engineering firm. Product builds, applied AI, and lab work live there. This division is the consulting side: what to build, how to structure it, and whether the plan in front of you is sound.
+[On this page](/software/#automation)
 
-[Visit micap.ai](https://micap.ai)
+### 04 System integrations
 
-Python, TypeScript, AWS, Terraform, Docker, Kubernetes, PostgreSQL.
+Connect the applications you already use through APIs. Define which system owns each record and how to handle duplicates, failed updates and retries.
 
-## How a software engagement runs
+[On this page](/software/#integrations)
 
-### 01 Name the decision
+## A question we can help answer
 
-Build, buy, or wait. The engagement starts from that choice, not from a tool list.
+### What does a first release look like?
 
-### 02 Write the scope
+Start with one workflow and agree on a test for success. We map the inputs, build a working version and review it with the people who use it. Before rollout, we agree on access, data handling, documentation and support.
 
-Scope in plain language, including the work that will not be done.
+## Discuss your project.
 
-### 03 Review the plan
-
-Architecture and delivery are checked against that scope, including what it will cost to operate.
-
-### 04 Leave a record
-
-The client keeps a written view they can hand to their team, a vendor, or to Micap AI when the work belongs in the lab.
-
-## Background
-
-Our consultants advise in Python and TypeScript, on AWS, with Terraform, Docker, Kubernetes, and PostgreSQL.
-
-Micap LLC’s software division is the consulting practice. Micap AI, at micap.ai, is the sister company: the Software Lab and AI Engineering firm. Product builds and lab work live there.
-
-## The other divisions
-
-- [Fractional Executive Services](/fractional.md): Three clusters of C-suite seats our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM). Scoped to the decision.
-- [Business](/business.md): Operating advice for enterprise and growth-stage clients: which efforts run now, which wait, and how people and money are sequenced.
-- [Construction Services](/construction.md): Construction management, value engineering, and cost-overrun prevention for capital projects.
-- [Real Estate Advising & Strategy](/real-estate.md): Owner’s representation, capital, acquisitions, and value-add for owners of portfolios and single assets.
-
-## Tell us what you are deciding.
-
-A short note is enough. It reaches the practice.
-
-[Start a conversation](/contact.md)
+[Request a discovery call](/contact/?request=call&practice=software)
 
 [info@micap.pro](mailto:info@micap.pro)

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import { markdownHref } from "@/lib/markdown-path";
+import { markdownHref } from "./markdown-path";
+import { SITE } from "./site";
 
 const image = {
   url: "/og.png",
   width: 1200,
   height: 630,
-  alt: "Micap LLC — consulting for software, business, construction, and real estate",
+  alt: "Micap LLC — Custom AI & Software Engineering, Agentic Deployment",
 };
 
 export function pageMetadata({
@@ -17,9 +18,10 @@ export function pageMetadata({
   description: string;
   path: string;
 }): Metadata {
-  const url = path === "/" ? "https://micap.pro/" : `https://micap.pro${path}`;
+  const url = SITE.url + (path === "/" ? "/" : path);
+  const fullTitle = path === "/" ? title : `${title} — Micap LLC`;
   return {
-    title: path === "/" ? { absolute: title } : title,
+    title: { absolute: fullTitle },
     description,
     alternates: {
       canonical: url,
@@ -28,14 +30,17 @@ export function pageMetadata({
       },
     },
     openGraph: {
-      title,
+      title: fullTitle,
       description,
       url,
+      siteName: SITE.name,
+      type: "website",
+      locale: SITE.locale,
       images: [image],
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: fullTitle,
       description,
       images: ["/og.png"],
     },

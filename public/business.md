@@ -1,62 +1,35 @@
 # Business Consulting
 
-> Operating advice for enterprise and growth-stage clients, from the operating cadence to the capital plan.
+> We trace how work moves through a business, from the initial request to the final handoff. That gives your team a practical way to simplify routine work.
 
-[Discuss this work](/contact.md)
+Business Consulting from Micap LLC. Process reviews, operating procedures and implementation planning for business teams.
 
-## What the work covers
+[Discuss your project](/contact/?practice=business)
 
-### 01 A portfolio of initiatives
+## What we cover
 
-Which efforts run now, which wait, and how people and money are sequenced so the important work is the work that moves.
+[Section anchor](/business/#scope)
 
-### 02 Where process costs
+### 01 Process review
 
-A look at the steps that protect an outcome, and the steps that only add time. The recommendation stays specific to the operation in front of us.
+Identify where information gets lost and where people repeat work.
 
-### 03 Decisions that cross a desk
+### 02 Operating procedures
 
-Many enterprise decisions are a project, a property, and a P&L at once. The engagement treats them as one decision.
+Define the steps, exceptions and approvals for a recurring process.
 
-### 04 A technical issue, in business terms
+### 03 Implementation planning
 
-Construction and software questions translated into cost, time, and what the owner is actually choosing.
+Sequence changes, document responsibilities and make the new workflow easy to adopt.
 
-## How a business engagement runs
+## A question we can help answer
 
-### 01 Start from the decision
+### Where do customer requests stall?
 
-The question the client has to answer, in their words, before any framework is applied.
+We trace a request from intake to resolution. Often the most useful change is a clear handoff between teams, a single place to check status or an automated prompt for missing information.
 
-### 02 Separate the problems
+## Discuss your project.
 
-An operating problem and a project problem ask for different work. They get named separately.
-
-### 03 Put time and money in order
-
-Sequence the effort so the scarce resource lands where the decision requires it.
-
-### 04 Leave a short written view
-
-A document the client can use. The length follows the decision, not a template.
-
-## Background
-
-The business practice works on how a portfolio of initiatives is sequenced, staffed, and paid for.
-
-That advice sits next to capital-program experience of over $25 million in annual spend on a Class A+ multifamily portfolio of over $3 billion: the cost of getting the sequence wrong, and the discipline of keeping it right.
-
-## The other divisions
-
-- [Fractional Executive Services](/fractional.md): Three clusters of C-suite seats our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM). Scoped to the decision.
-- [Software Development & Digital Transformations](/software.md): Scoping, architecture, and delivery advice for enterprises deciding what software is worth building.
-- [Construction Services](/construction.md): Construction management, value engineering, and cost-overrun prevention for capital projects.
-- [Real Estate Advising & Strategy](/real-estate.md): Owner’s representation, capital, acquisitions, and value-add for owners of portfolios and single assets.
-
-## Tell us what you are deciding.
-
-A short note is enough. It reaches the practice.
-
-[Start a conversation](/contact.md)
+[Request a discovery call](/contact/?request=call&practice=business)
 
 [info@micap.pro](mailto:info@micap.pro)

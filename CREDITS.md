@@ -1,6 +1,29 @@
 # Media credits
 
-Hero footage and posters on micap.pro are royalty-free stock used under the **Pexels License**.
+The current pages use still photographs, one generated facade illustration, a vector mark, and self-hosted Newsreader and Public Sans (SIL Open Font License, files and licenses in `public/fonts/`). Earlier ambient video files remain in `public/media/` but no current route references them. Their provenance is kept below so the approved cities stay auditable.
+
+## Current page assets
+
+Pexels license reference: https://www.pexels.com/license/
+
+The facade and its smaller responsive version are one generated editorial illustration. They do not depict a Micap asset, office, or client. The mark and practice symbols are original vector artwork.
+
+| Page | File | Subject | Location | Creator | Source |
+| --- | --- | --- | --- | --- | --- |
+| Home | `public/media/facade.webp`, `facade-sm.webp` | Generated architectural illustration | Not a city photograph | Generated for this design | — |
+| Home, software process | `public/media/boardroom/1-1280.webp` | Conference room | Interior; not a skyline | Gustavo Galeano Maz | https://www.pexels.com/photo/modern-conference-room-with-glass-table-and-chairs-3184339/ |
+| Software | `public/media/server.jpg` | Server racks | Data center interior | Pexels | https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg |
+| Business | `public/media/business-1600.webp` | Financial district | San Francisco, California | Offgrideli | https://www.pexels.com/video/drone-footage-of-skyscrapers-in-downtown-san-francisco-13175374/ |
+| Fractional | `public/media/boardroom/3-1920.webp` | Conference table | Interior; not a skyline | Andrew Patrick Photo | https://www.pexels.com/photo/a-conference-room-with-a-table-and-chairs-8468919/ |
+| Built Environment | `public/media/construction-1600.webp` | Scaffolding | San Francisco, California | Abigail Sylvester | https://www.pexels.com/photo/construction-workers-standing-on-the-scaffolding-outside-of-a-building-in-city-17745340/ |
+| Real estate | `public/media/real-estate-1600.webp` | Lake community | Irvine, California | Griffin Wooldridge | https://www.pexels.com/video/aerial-view-of-scenic-irvine-lake-community-32278336/ |
+| Our firm | `public/media/about-1600.webp` | Lakefront neighborhood | Irvine, California | Griffin Wooldridge | https://www.pexels.com/video/aerial-view-of-scenic-irvine-lakefront-properties-32278327/ |
+
+City photographs on the current pages are San Francisco (business and construction, different subjects) and Irvine (real estate and about, different clips). The server room and both conference rooms are interiors. The facade is an illustration. No Manhattan or other-city skyline is used.
+
+## Previous ambient video
+
+Hero footage and posters from the previous design are royalty-free stock used under the **Pexels License**.
 
 - License: https://www.pexels.com/license/ — free for commercial and non-commercial use, including on a website. Attribution is not required. Modification is allowed.
 - Attribution: not shown on the pages. Credits are recorded here so the source, creator, license, and verified location stay auditable.

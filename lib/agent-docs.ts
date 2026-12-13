@@ -2,27 +2,14 @@ import type { Inline, LegalBlock, LegalDoc } from "./legal-content";
 import { privacyPolicy, termsOfService } from "./legal-content";
 import { markdownHref } from "./markdown-path";
 import {
-  aboutCopy,
-  constructionScale,
-  contactCopy,
-  contactFormCopy,
-  fractionalClusters,
-  homeCopy,
-  inquiryBand,
-  practiceCtas,
-  realEstateFocus,
-  softwareSister,
-} from "./page-copy";
-import {
   CONTACT_EMAIL,
   LEGAL_EFFECTIVE_DATE,
   SITE,
-  firmCapabilities,
-  fractionalGroups,
   practices,
+  propertyPractice,
+  services,
   routes,
-  whyMicap,
-  type Practice,
+  type Service,
 } from "./site";
 
 export type AgentDoc = {
@@ -34,7 +21,22 @@ export type AgentDoc = {
   body: string;
 };
 
-const FORBIDDEN = ["AI LLC"];
+const FORBIDDEN = ["AI LLC", "Jeffrey"];
+
+const PORTFOLIO_FIGURES = [
+  ["$3 billion+", "Portfolio value"],
+  ["$250M+", "Project size"],
+  ["$25M+", "Annual spend"],
+  ["3,600+", "Units in the program"],
+  ["30+", "Commercial doors"],
+] as const;
+
+const SOFTWARE_ANCHORS = ["ai", "apps", "automation", "integrations"] as const;
+const FRACTIONAL_ANCHORS = [
+  "leadership-operations",
+  "technology-ai",
+  "finance-growth",
+] as const;
 
 function oneLine(value: string): string {
   return value.replace(/\s+/g, " ").trim();
@@ -47,188 +49,229 @@ function joinBlocks(blocks: Array<string | undefined>): string {
     .join("\n\n");
 }
 
-function numbered(items: { title: string; body: string }[]): string {
-  return items
-    .map((item, index) => {
-      const label = String(index + 1).padStart(2, "0");
-      return `### ${label} ${item.title}\n\n${item.body}`;
-    })
-    .join("\n\n");
-}
-
 function mailto(address = CONTACT_EMAIL): string {
   return `[${address}](mailto:${address})`;
-}
-
-function inquiryBlock(): string {
-  return joinBlocks([
-    `## ${inquiryBand.title}`,
-    inquiryBand.body,
-    `[${inquiryBand.cta}](/contact.md)`,
-    mailto(),
-  ]);
 }
 
 function page(title: string, lede: string, blocks: Array<string | undefined>): string {
   return `${joinBlocks([`# ${title}`, `> ${oneLine(lede)}`, ...blocks])}\n`;
 }
 
-function otherDivisions(current: Practice["slug"]): string {
-  const items = practices
-    .filter((item) => item.slug !== current)
-    .map(
-      (item) =>
-        `- [${item.nav}](${markdownHref(`/${item.slug}/`)}): ${oneLine(item.card)}`,
-    );
-  return joinBlocks([`## ${practiceCtas.others}`, items.join("\n")]);
-}
-
-function practiceBody(practice: Practice, extra?: string): string {
-  const covers =
-    practice.covers.length > 0
-      ? joinBlocks([`## ${practiceCtas.covers}`, numbered(practice.covers)])
-      : undefined;
-  return page(practice.title, practice.lede, [
-    `[${practiceCtas.discuss}](/contact.md)`,
-    covers,
-    extra,
-    joinBlocks([`## ${practice.approachTitle}`, numbered(practice.approach)]),
-    joinBlocks([`## ${practiceCtas.background}`, ...practice.background]),
-    otherDivisions(practice.slug),
-    inquiryBlock(),
+function inquiryBlock(slug = ""): string {
+  const href = slug
+    ? `/contact/?request=call&practice=${slug}`
+    : "/contact/?request=call";
+  return joinBlocks([
+    "## Discuss your project.",
+    `[Request a discovery call](${href})`,
+    mailto(),
   ]);
 }
 
-function fractionalExtra(): string {
-  const groups = fractionalGroups
-    .map((group) => {
-      const roles = group.roles
-        .map((role) => `#### ${role.title}\n\n${role.body}`)
-        .join("\n\n");
-      return joinBlocks([`### ${group.title}`, group.framing, roles]);
+function figuresBlock(): string {
+  const rows = PORTFOLIO_FIGURES.map(([value, label]) => `- ${value}: ${label}`).join(
+    "\n",
+  );
+  return joinBlocks([
+    "## Capital program experience",
+    "### Class A+ multifamily portfolio",
+    "These figures describe the experience our practices draw on across one portfolio.",
+    rows,
+  ]);
+}
+
+function coversBlock(service: Service): string {
+  const anchors =
+    service.slug === "software"
+      ? SOFTWARE_ANCHORS
+      : service.slug === "fractional"
+        ? FRACTIONAL_ANCHORS
+        : [];
+  const items = service.covers
+    .map(([title, body], index) => {
+      const anchor = anchors[index];
+      const link = anchor
+        ? `\n\n[On this page](/${service.slug}/#${anchor})`
+        : "";
+      return `### ${String(index + 1).padStart(2, "0")} ${title}\n\n${body}${link}`;
     })
     .join("\n\n");
-  const practice = practices.find((item) => item.slug === "fractional");
-  if (!practice) throw new Error("Missing fractional practice");
+  const scopeId =
+    service.slug === "fractional" ? "fractional-executive-services" : "scope";
   return joinBlocks([
-    `## ${practice.title}`,
-    fractionalClusters.kicker,
-    fractionalClusters.lead,
-    practice.lede,
-    groups,
+    `## What we cover`,
+    `[Section anchor](/${service.slug}/#${scopeId})`,
+    items,
   ]);
 }
 
-function softwareExtra(): string {
-  return joinBlocks([
-    `## ${softwareSister.eyebrow}`,
-    `### ${softwareSister.title}`,
-    softwareSister.body,
-    `[${softwareSister.cta}](${softwareSister.href})`,
-    softwareSister.stack,
+function serviceBody(service: Service): string {
+  const shared = service.slug === "construction" || service.slug === "real-estate";
+  const sibling = propertyPractice.links.find((link) => link.slug !== service.slug);
+  const siblingLine =
+    shared && sibling
+      ? `[Explore ${sibling.label}](/${sibling.slug}/)`
+      : undefined;
+  const disclaimer =
+    service.slug === "real-estate"
+      ? "This page is not an offer of securities or a brokerage solicitation."
+      : undefined;
+  return page(service.title, service.lede, [
+    service.description,
+    `[Discuss your project](/contact/?practice=${service.slug})`,
+    coversBlock(service),
+    siblingLine,
+    shared ? figuresBlock() : undefined,
+    joinBlocks([
+      "## A question we can help answer",
+      `### ${service.question}`,
+      service.answer,
+      disclaimer,
+    ]),
+    inquiryBlock(service.slug),
   ]);
-}
-
-function constructionExtra(): string {
-  const figures = constructionScale.figures
-    .map((figure) => `- ${figure.value}: ${figure.label}`)
-    .join("\n");
-  return joinBlocks([
-    `## ${constructionScale.heading}`,
-    constructionScale.body,
-    figures,
-  ]);
-}
-
-function realEstateExtra(): string {
-  const items = realEstateFocus.items
-    .map((item) => `### ${item.title}\n\n${item.body}`)
-    .join("\n\n");
-  return joinBlocks([`## ${realEstateFocus.heading}`, items]);
 }
 
 function homeBody(): string {
-  const divisions = practices
-    .map(
-      (practice) =>
-        joinBlocks([
-          `### ${practice.index} ${practice.title}`,
+  const directory = practices
+    .map((practice, index) => {
+      const label = String(index + 1).padStart(2, "0");
+      if (practice.slug === propertyPractice.slug) {
+        const links = propertyPractice.links
+          .map((link) => `- [${link.label}](/${link.slug}/)`)
+          .join("\n");
+        return joinBlocks([
+          `### ${label} ${practice.nav}`,
           practice.card,
-          `[${homeCopy.viewPractice}](${markdownHref(`/${practice.slug}/`)})`,
-        ]),
-    )
+          links,
+          "[Built Environment & Real Estate Services](/#construction-real-estate)",
+        ]);
+      }
+      return joinBlocks([
+        `### ${label} ${practice.title}`,
+        practice.card,
+        `[${practice.nav}](/${practice.slug}/)`,
+      ]);
+    })
     .join("\n\n");
-  const why = whyMicap
-    .map((item) => `### ${item.index} ${item.title}\n\n${item.body}`)
+
+  const build = [
+    [
+      "AI applications",
+      "Turn documents and messages into structured data your team can review.",
+      "/software/#ai",
+    ],
+    [
+      "Agentic Deployment",
+      "Connect AI agents to your tools and define which actions need approval.",
+      "/software/#automation",
+    ],
+    [
+      "Custom software",
+      "Build portals, dashboards and integrations around your operations.",
+      "/software/#apps",
+    ],
+  ]
+    .map(([title, body, href]) => `### ${title}\n\n${body}\n\n[${title}](${href})`)
     .join("\n\n");
-  const capabilities = firmCapabilities
-    .map((fact) => `### ${fact.term}\n\n${fact.detail}`)
-    .join("\n\n");
-  return page(homeCopy.titleLines.join(" "), homeCopy.lede, [
-    joinBlocks([
-      `## ${homeCopy.divisionsHeading}`,
-      homeCopy.divisionsIntro,
-      divisions,
-    ]),
-    joinBlocks([`## ${homeCopy.whyHeading}`, why]),
-    joinBlocks([
-      `## ${homeCopy.bringsHeading}`,
-      homeCopy.bringsBody,
-      `[${homeCopy.aboutCta}](/about.md)`,
-      capabilities,
-    ]),
-    inquiryBlock(),
-  ]);
+
+  return page(
+    "Micap LLC | Consulting & Advisory Services",
+    "We build software and deploy AI agents that process requests, update records and flag exceptions for review. Our industry experience spans healthcare, manufacturing, real estate and the built environment.",
+    [
+      "Custom AI & Software Engineering",
+      "Agentic Deployment",
+      "[Discuss your project](/contact/)",
+      "[Try a workflow](/#approach)",
+      joinBlocks(["## Our consulting practices", "[Divisions](/#divisions)", directory]),
+      joinBlocks(["## What we build", build]),
+      joinBlocks([
+        "## See the agent at work.",
+        "Fictional simulation · Agentic Deployment",
+        "Fictional data, preset rules. Everything stays in this browser. No real payments, approvals, inventory changes, dispatches or messages.",
+        "### 01 Supplier payment",
+        "120 billed. Only 96 received. The invoice matches the purchase order. Receiving can’t account for part of it. Only the fully documented balance can return to accounts payable for human review.",
+        "### 02 Quality hold",
+        "One failed lot. Which orders stop? Trace the failed lot across orders. Pause only the shipments that depend on the failed lot. Inventory remains held for warehouse review.",
+        "### 03 Field dispatch",
+        "Can the crew finish in one visit? Catch missing parts, unconfirmed access and gaps in crew coverage before anyone makes the trip. No crew is dispatched. Notices stay queued until supervisor approval.",
+        "The simulations are visibly fictional, run only in the browser, and do not send messages or change records.",
+        "[Discuss your workflow](/contact/?request=call&practice=software)",
+        "[Request a discovery call](/contact/?request=call&practice=software)",
+      ]),
+      joinBlocks([
+        "## Start with one workflow.",
+        "Our software process",
+        "Show us a task your team repeats. We’ll map the steps, identify where software can help and agree on what a successful first release should do.",
+        "We build a working version for your team to test. Together we check the exceptions, permissions and handoffs before rollout.",
+        "[Explore our software services](/software/)",
+      ]),
+      inquiryBlock(),
+    ],
+  );
 }
 
 function aboutBody(): string {
-  const capabilities = firmCapabilities
-    .map((fact) => `### ${fact.term}\n\n${fact.detail}`)
+  const capabilities = practices
+    .map((practice, index) => {
+      const label = String(index + 1).padStart(2, "0");
+      if (practice.slug === propertyPractice.slug) {
+        const links = propertyPractice.links
+          .map((link) => `- [${link.label}](/${link.slug}/)`)
+          .join("\n");
+        return joinBlocks([`### ${label} ${practice.title}`, practice.card, links]);
+      }
+      return joinBlocks([
+        `### ${label} ${practice.title}`,
+        practice.card,
+        `[${practice.title}](/${practice.slug}/)`,
+      ]);
+    })
     .join("\n\n");
-  const divisions = practices
-    .map(
-      (practice) =>
-        `- [${practice.title}](${markdownHref(`/${practice.slug}/`)})`,
-    )
-    .join("\n");
-  return page(aboutCopy.title, aboutCopy.lede, [
-    joinBlocks([
-      `## ${aboutCopy.organizedHeading}`,
-      aboutCopy.organizedFirst,
-      `${aboutCopy.sisterBefore}[${aboutCopy.sisterName}](${aboutCopy.sisterHref})${aboutCopy.sisterAfter}`,
-      aboutCopy.roster,
-    ]),
-    joinBlocks([
-      `## ${aboutCopy.capabilityHeading}`,
-      `${aboutCopy.writeTo} ${mailto()}.`,
-      capabilities,
-    ]),
-    joinBlocks([`## ${aboutCopy.divisionsHeading}`, divisions]),
-    inquiryBlock(),
-  ]);
+
+  return page(
+    "About Micap LLC",
+    "Micap LLC is a consulting firm with four practices and experience in healthcare, manufacturing, real estate and the built environment.",
+    [
+      "Micap LLC is a consulting firm with four practices. We build software, improve business operations, provide fractional executive support and manage capital projects for property owners. Our industry experience also includes healthcare and manufacturing.",
+      "[Contact Micap](/contact/)",
+      joinBlocks(["## Firm capabilities", capabilities]),
+      figuresBlock(),
+      inquiryBlock(),
+    ],
+  );
 }
 
 function contactBody(): string {
-  const divisions = [contactFormCopy.unsure, ...practices.map((practice) => practice.nav)];
-  return page(contactCopy.title, contactCopy.lede, [
-    mailto(),
-    joinBlocks([
-      `## ${contactCopy.writeHeading}`,
-      `${contactCopy.writeBefore}${mailto()}${contactCopy.writeAfter}`,
-      [
-        `- ${contactFormCopy.name}`,
-        `- ${contactFormCopy.email}`,
-        `- ${contactFormCopy.organization} (optional)`,
-        `- ${contactFormCopy.division}: ${divisions.join("; ")}`,
-        `- ${contactFormCopy.deciding}`,
-      ].join("\n"),
-      `${contactFormCopy.submit}. ${contactFormCopy.hint}`,
-    ]),
-    joinBlocks([
-      `## ${contactCopy.usefulHeading}`,
-      contactCopy.useful.map((item) => `- ${item}`).join("\n"),
-    ]),
-  ]);
+  const choices = ["Not sure yet", ...practices.map((practice) => practice.nav)];
+  return page(
+    "Contact",
+    "Contact Micap LLC at info@micap.pro to discuss a project or request a discovery call with our advisory team.",
+    [
+      "Start a conversation.",
+      "Tell us about the project, the challenge you face and what you want to accomplish. A short description is enough to start.",
+      mailto(),
+      "This form prepares an email in your own mail app. The site does not store your message. Please leave out confidential details.",
+      joinBlocks([
+        "## How can we help?",
+        "- Discuss a project",
+        "- Request a discovery call",
+        "A discovery request can include preferred times and a time zone. It does not reserve a time or opt you into texts.",
+        `Query parameters on /contact/ preselect the request and practice. \`request=call\` selects a discovery call. \`practice\` accepts software, business, fractional, construction, real-estate, or ${propertyPractice.slug}. Construction and real estate both select ${propertyPractice.nav}.`,
+      ]),
+      joinBlocks([
+        "## Fields",
+        "- Name",
+        "- Email",
+        "- Organization (optional)",
+        `- Practice: ${choices.join("; ")}`,
+        "- How can Micap help with your project?",
+        "- Preferred times and time zone, when a discovery call is requested",
+      ]),
+      "Review and send the draft in your mail app. If the mail app does not open, the page shows a copy to paste into an email to info@micap.pro. Nothing is sent by the site.",
+      "See the [Privacy Policy](/privacy/) and [Terms of Service](/terms/).",
+    ],
+  );
 }
 
 function inlineMarkdown(part: Inline): string {
@@ -276,30 +319,30 @@ function makeDoc(
 }
 
 export function buildDocs(): AgentDoc[] {
-  const practiceDocs = practices.map((practice) => {
-    const extra =
-      practice.slug === "fractional"
-        ? fractionalExtra()
-        : practice.slug === "software"
-          ? softwareExtra()
-          : practice.slug === "construction"
-            ? constructionExtra()
-            : practice.slug === "real-estate"
-              ? realEstateExtra()
-              : undefined;
-    return makeDoc(
-      `/${practice.slug}/`,
-      practice.title,
-      practice.description,
-      practiceBody(practice, extra),
-    );
-  });
+  const serviceDocs = services.map((service) =>
+    makeDoc(`/${service.slug}/`, service.title, service.description, serviceBody(service)),
+  );
 
   return [
-    makeDoc("/", "Home", homeCopy.metaDescription, homeBody()),
-    ...practiceDocs,
-    makeDoc("/about/", "About", aboutCopy.metaDescription, aboutBody()),
-    makeDoc("/contact/", "Contact", contactCopy.metaDescription, contactBody()),
+    makeDoc(
+      "/",
+      "Home",
+      SITE.description,
+      homeBody(),
+    ),
+    ...serviceDocs,
+    makeDoc(
+      "/about/",
+      "Our firm",
+      "Micap LLC is a consulting firm with four practices and experience in healthcare, manufacturing, real estate and the built environment.",
+      aboutBody(),
+    ),
+    makeDoc(
+      "/contact/",
+      "Contact",
+      `Contact Micap LLC at ${CONTACT_EMAIL} to discuss a project or request a discovery call with our advisory team.`,
+      contactBody(),
+    ),
     makeDoc(
       "/privacy/",
       privacyPolicy.title,
@@ -322,16 +365,15 @@ export function renderLlmsTxt(docs: AgentDoc[]): string {
     if (!doc) throw new Error(`llms.txt is missing ${href}`);
     return `- [${doc.linkTitle}](${doc.href}): ${doc.note}`;
   };
-  const practiceLinks = practices
-    .map((practice) => item(markdownHref(`/${practice.slug}/`)))
+  const practiceLinks = services
+    .map((service) => item(markdownHref(`/${service.slug}/`)))
     .join("\n");
-  const sister = `${aboutCopy.sisterBefore.slice(aboutCopy.sisterBefore.indexOf("Software"))}${aboutCopy.sisterName}${aboutCopy.sisterAfter}`;
   return [
     `# ${SITE.name}`,
     "",
     `> ${SITE.description}`,
     "",
-    `${aboutCopy.writeTo} ${CONTACT_EMAIL}. ${sister}`,
+    `Write to ${CONTACT_EMAIL}. Micap LLC is a consulting firm. The four practices are ${practices.map((practice) => practice.title).join(", ").replace(/, ([^,]+)$/, ", and $1")}. Built Environment and Real Estate Advising & Strategy are separate pages inside Built Environment & Real Estate Services. Owner’s Representation leads the real estate page.`,
     "",
     "## Practices",
     "",
@@ -398,8 +440,8 @@ export function buildAgentFiles(): { filename: string; body: string }[] {
   }
 
   for (const route of routes) {
-    const href = markdownHref(route.path);
-    if (!hrefs.has(href)) throw new Error(`No markdown mirror for ${route.path}`);
+    const href = markdownHref(route);
+    if (!hrefs.has(href)) throw new Error(`No markdown mirror for ${route}`);
   }
 
   for (const file of files) {
