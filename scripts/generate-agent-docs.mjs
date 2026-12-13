@@ -58,4 +58,58 @@ for (const file of files) {
   writeFileSync(join(publicDir, file.filename), file.body);
 }
 
+assertCatalog(publicDir, files);
+
 console.log(`Wrote ${files.map((file) => file.filename).join(", ")}`);
+
+function assertCatalog(dir, generated) {
+  const catalogPath = join(dir, ".well-known", "ai-catalog.json");
+  const raw = readFileSync(catalogPath, "utf8");
+  const catalog = JSON.parse(raw);
+  if (!Array.isArray(catalog.entries) || catalog.entries.length === 0) {
+    throw new Error("ai-catalog.json needs an entries array");
+  }
+  for (const phrase of ["Jeffrey", "Micap AI LLC", "AI LLC"]) {
+    if (raw.includes(phrase)) {
+      throw new Error(`ai-catalog.json contains forbidden text: ${phrase}`);
+    }
+  }
+  if (/\bmcp\b/i.test(raw)) {
+    throw new Error("ai-catalog.json must not claim an MCP server");
+  }
+
+  const listed = new Map();
+  for (const entry of catalog.entries) {
+    if (typeof entry.identifier !== "string" || !entry.identifier.startsWith("urn:air:micap.pro:")) {
+      throw new Error("ai-catalog entry identifier must be a urn:air:micap.pro: URN");
+    }
+    if (typeof entry.displayName !== "string" || !entry.displayName.trim()) {
+      throw new Error(`${entry.identifier} is missing displayName`);
+    }
+    if (typeof entry.url !== "string" || entry.data !== undefined) {
+      throw new Error(`${entry.identifier} must have a url and no inline data`);
+    }
+    const pathname = new URL(entry.url).pathname.replace(/^\//, "");
+    const expectedType = pathname.endsWith(".md")
+      ? "text/markdown"
+      : pathname === "llms.txt"
+        ? "text/plain"
+        : null;
+    if (entry.type !== expectedType) {
+      throw new Error(`${entry.identifier} type must be ${expectedType}`);
+    }
+    if (!Array.isArray(entry.representativeQueries) || entry.representativeQueries.length < 2) {
+      throw new Error(`${entry.identifier} needs at least two representative queries`);
+    }
+    if (listed.has(pathname)) throw new Error(`ai-catalog.json lists ${pathname} twice`);
+    listed.set(pathname, entry.identifier);
+  }
+
+  const expected = new Set(generated.map((file) => file.filename));
+  for (const filename of expected) {
+    if (!listed.has(filename)) throw new Error(`ai-catalog.json does not list ${filename}`);
+  }
+  for (const filename of listed.keys()) {
+    if (!expected.has(filename)) throw new Error(`ai-catalog.json lists unknown file ${filename}`);
+  }
+}
