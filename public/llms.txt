@@ -15,7 +15,7 @@ Write to info@micap.pro. Micap LLC is a consulting firm. The four practices are 
 ## Firm
 
 - [Home](/index.md): Micap LLC is a consulting firm offering AI Engineering & Software Development, business consulting, fractional executive services, and Built Environment & Real Estate Services.
-- [Our firm](/about.md): Micap LLC is a consulting firm with four practices and experience in healthcare, manufacturing, real estate and the built environment.
+- [Our firm](/about.md): Micap LLC is a consulting firm with four practices and experience in technology, healthcare, legal, manufacturing, real estate, and the built environment.
 - [Contact](/contact.md): Contact Micap LLC at info@micap.pro to discuss a project or request a discovery call with our advisory team.
 
 ## Optional

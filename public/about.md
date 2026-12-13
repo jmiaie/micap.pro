@@ -1,8 +1,8 @@
 # About Micap LLC
 
-> Micap LLC is a consulting firm with four practices and experience in healthcare, manufacturing, real estate and the built environment.
+> Micap LLC is a consulting firm with four practices and experience in technology, healthcare, legal, manufacturing, real estate, and the built environment.
 
-Micap LLC is a consulting firm with four practices. We build software, improve business operations, provide fractional executive support and manage capital projects for property owners. Our industry experience also includes healthcare and manufacturing.
+Micap LLC is a consulting firm with four practices. We build software, improve business operations, provide fractional executive support and manage capital projects for property owners. Our industry experience also includes technology, healthcare, legal, and manufacturing.
 
 [Contact Micap](/contact/)
 

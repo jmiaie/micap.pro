@@ -34,10 +34,11 @@ export default function Home() {
             <em>Agentic Deployment</em>
           </h1>
           <p className="intro">
-            We build software and deploy AI agents that process requests, update
-            records and flag exceptions for review. Our industry experience
-            spans healthcare, manufacturing, real estate and the built
-            environment.
+            We build software, optimize operations, and deploy AI agents that
+            process requests, update records, and flag exceptions for review.
+            Our industry experience
+            spans technology, healthcare, legal, manufacturing, real estate,
+            and the built environment.
           </p>
           <div className="actions">
             <a className="btn light" href="/contact/">

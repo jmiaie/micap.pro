@@ -1,6 +1,6 @@
 # Micap LLC | Consulting & Advisory Services
 
-> We build software and deploy AI agents that process requests, update records and flag exceptions for review. Our industry experience spans healthcare, manufacturing, real estate and the built environment.
+> We build software, optimize operations, and deploy AI agents that process requests, update records, and flag exceptions for review. Our industry experience spans technology, healthcare, legal, manufacturing, real estate, and the built environment.
 
 Custom AI & Software Engineering
 

@@ -177,7 +177,7 @@ function homeBody(): string {
 
   return page(
     "Micap LLC | Consulting & Advisory Services",
-    "We build software and deploy AI agents that process requests, update records and flag exceptions for review. Our industry experience spans healthcare, manufacturing, real estate and the built environment.",
+    "We build software, optimize operations, and deploy AI agents that process requests, update records, and flag exceptions for review. Our industry experience spans technology, healthcare, legal, manufacturing, real estate, and the built environment.",
     [
       "Custom AI & Software Engineering",
       "Agentic Deployment",
@@ -231,9 +231,9 @@ function aboutBody(): string {
 
   return page(
     "About Micap LLC",
-    "Micap LLC is a consulting firm with four practices and experience in healthcare, manufacturing, real estate and the built environment.",
+    "Micap LLC is a consulting firm with four practices and experience in technology, healthcare, legal, manufacturing, real estate, and the built environment.",
     [
-      "Micap LLC is a consulting firm with four practices. We build software, improve business operations, provide fractional executive support and manage capital projects for property owners. Our industry experience also includes healthcare and manufacturing.",
+      "Micap LLC is a consulting firm with four practices. We build software, improve business operations, provide fractional executive support and manage capital projects for property owners. Our industry experience also includes technology, healthcare, legal, and manufacturing.",
       "[Contact Micap](/contact/)",
       joinBlocks(["## Firm capabilities", capabilities]),
       figuresBlock(),
@@ -334,7 +334,7 @@ export function buildDocs(): AgentDoc[] {
     makeDoc(
       "/about/",
       "Our firm",
-      "Micap LLC is a consulting firm with four practices and experience in healthcare, manufacturing, real estate and the built environment.",
+      "Micap LLC is a consulting firm with four practices and experience in technology, healthcare, legal, manufacturing, real estate, and the built environment.",
       aboutBody(),
     ),
     makeDoc(
