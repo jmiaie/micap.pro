@@ -8,7 +8,7 @@ Effective December 10, 2026
 
 Micap LLC operates micap.pro. In this policy, Micap LLC, we, and us mean that company. For a privacy request, email [info@micap.pro](mailto:info@micap.pro).
 
-Micap LLC is a business and technology consultancy. The practices are AI & Software Development, Business Consulting, Fractional Executive Services, Owner’s Representation, and Real Estate Advising & Strategy.
+Micap LLC is a business and technology consultancy. The practices are AI Engineering & Software Development, Business Consulting, Fractional Executive Services, and Built Environment & Real Estate Services.
 
 ## Information we collect
 
@@ -42,6 +42,10 @@ Web forms, booking calendars, and messaging are provided through third-party ser
 No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.
 
 We do not sell personal information.
+
+Message frequency varies. Message and data rates may apply.
+
+Carriers are not liable for delayed or undelivered messages.
 
 ## How to opt out
 

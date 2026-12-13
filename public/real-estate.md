@@ -1,82 +1,55 @@
 # Real Estate Advising & Strategy
 
-> Owner’s representation, and advice on capital, acquisitions, and value-add. For clients deciding what to buy, what to improve, and what a number is actually worth.
+> Owner’s Representation brings our team to your side of the table. We advise on acquisitions, capital plans and improvements for multifamily and commercial properties.
 
-[Discuss this work](/contact.md)
+Owner’s Representation leads Real Estate Advising & Strategy at Micap LLC, alongside acquisition reviews and capital planning for properties and portfolios.
 
-## What the work covers
+[Discuss your project](/contact/?practice=real-estate)
 
-### 01 Owner’s representation
+## What we cover
 
-A seat on the owner’s side of portfolios and single assets, from the documents through the field.
+[Section anchor](/real-estate/#scope)
+
+### 01 Owner’s Representation
+
+We represent your interests across a single property or a portfolio, reviewing documents, coordinating project teams and checking work in the field.
 
 ### 02 Acquisitions
 
-Basis, condition, and the work the price assumes will happen after closing. The question is what the number leaves unsaid.
+Test the purchase assumptions against property condition and the work required after closing.
 
-### 03 Capital
+### 03 Capital planning
 
-A capital plan for the asset in front of you: what the work costs, when it has to happen, and what can wait.
+Prioritize repairs and improvements by urgency, cost and the impact of deferring the work.
 
-### 04 Value-add
+### 04 Property improvements
 
-Improvements read the way a builder reads them. Scope, sequence, and the cost of doing the work while the asset is occupied or leased.
+Plan renovations around occupancy, lease obligations and the sequence of work on site.
 
-### 05 Markets
+[Explore Built Environment](/construction/)
 
-Portfolio and asset work, including Southern California and Maricopa County, Arizona. The advice stays specific to the property in front of the client.
+## Capital program experience
 
-## Capital, acquisitions, value-add
+### Class A+ multifamily portfolio
 
-### Capital
+These figures describe the experience our practices draw on across one portfolio.
 
-What the work costs, when it has to be spent, and what can wait without damaging the asset.
+- $3 billion+: Portfolio value
+- $250M+: Project size
+- $25M+: Annual spend
+- 3,600+: Units in the program
+- 30+: Commercial doors
 
-### Acquisitions
+## A question we can help answer
 
-A read of basis and condition before the price becomes a plan you have to live with.
+### What will this property need after closing?
 
-### Value-add
+We review the acquisition assumptions alongside site conditions, then sequence improvements and estimate their impact on the capital plan. Our work includes Southern California and Maricopa County, Arizona.
 
-Improvements scoped the way they will actually be built, including work done while a property is occupied.
+This page is not an offer of securities or a brokerage solicitation.
 
-## How a real estate engagement runs
+## Discuss your project.
 
-### 01 Start with the asset
-
-The property, the basis, and the work the price assumes.
-
-### 02 Separate the questions
-
-What to buy, and what the capital plan looks like after closing, are different decisions.
-
-### 03 Price the work
-
-Value-add costed the way the construction will actually run.
-
-### 04 Write it down before money moves
-
-A view the client can use while the decision is still open.
-
-## Background
-
-The real estate practice provides owner’s representation and advises on capital, acquisitions, and value-add for multifamily and commercial property.
-
-That work draws on owner’s-representative experience with a Class A+ multifamily portfolio of over $3 billion: project size over $250 million, over $25 million in annual spend on that portfolio, over 3,600 units, and 30+ commercial doors.
-
-Micap advises on the decision. This page is not an offer of securities and not a brokerage solicitation.
-
-## The other divisions
-
-- [Fractional Executive Services](/fractional.md): Three clusters of C-suite seats our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM). Scoped to the decision.
-- [Software Development & Digital Transformations](/software.md): Scoping, architecture, and delivery advice for enterprises deciding what software is worth building.
-- [Business](/business.md): Operating advice for enterprise and growth-stage clients: which efforts run now, which wait, and how people and money are sequenced.
-- [Construction Services](/construction.md): Construction management, value engineering, and cost-overrun prevention for capital projects.
-
-## Tell us what you are deciding.
-
-A short note is enough. It reaches the practice.
-
-[Start a conversation](/contact.md)
+[Request a discovery call](/contact/?request=call&practice=real-estate)
 
 [info@micap.pro](mailto:info@micap.pro)

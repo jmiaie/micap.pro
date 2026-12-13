@@ -1,16 +1,15 @@
 # micap.pro
 
-Marketing site for **Micap LLC**, a multinational business and technology consultancy. Five divisions:
+Marketing site for **Micap LLC**, a consulting firm. Four practices:
 
-1. Fractional Executive Services
-2. Software Development & Digital Transformations
-3. Business Consulting
-4. Construction Services
-5. Real Estate Advising & Strategy (capital, acquisitions, value-add)
+1. AI Engineering & Software Development (navigation: AI & Software Dev)
+2. Business Consulting
+3. Fractional Executive Services
+4. Built Environment & Real Estate Services, with separate pages for Built Environment (`/construction/`) and Real Estate Advising & Strategy (`/real-estate/`). Owner’s Representation leads the real estate page.
 
-The sister firm [Micap AI](https://micap.ai) is the Software Lab and AI Engineering practice. It is linked from the software division. The published contact address is `info@micap.pro` (the `CONTACT_EMAIL` constant in `lib/site.ts`). That address must exist as a Google Workspace alias or user before mail to it will arrive. Adding the alias does not change DNS.
+The published contact address is `info@micap.pro` (the `CONTACT_EMAIL` constant in `lib/site.ts`). That address must exist as a Google Workspace alias or user before mail to it will arrive. Adding the alias does not change DNS.
 
-Built with Next.js 14 and Tailwind CSS. The production build is a **fully static export** (`output: 'export'`) and can be hosted on Cloudflare Pages or GitHub Pages.
+Built with Next.js 14. The production build is a **fully static export** (`output: 'export'`) and can be hosted on Cloudflare Pages or GitHub Pages. Pages are indexed (`index, follow`). `public/llms.txt` and the markdown mirrors under `public/*.md` are generated from the same copy as the pages.
 
 ## Development
 
@@ -21,7 +20,7 @@ npm run build  # static export to ./out
 npm run lint
 ```
 
-`npm run build` writes the site to `./out`, including `sitemap.xml`, `robots.txt`, and `404.html`. Video files are self-hosted under `public/media/`. Sources and licenses are in [`CREDITS.md`](CREDITS.md).
+`npm run build` writes the site to `./out`, including `sitemap.xml`, `robots.txt`, `llms.txt`, markdown mirrors, and `404.html`. Page images, fonts, and `public/interactions.js` are self-hosted. Sources and licenses are in [`CREDITS.md`](CREDITS.md).
 
 ## Deployment
 

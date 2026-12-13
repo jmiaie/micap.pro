@@ -1,88 +1,41 @@
 # Fractional Executive Services
 
-> Our executives step into the seat and run it. The scope is a defined slice of leadership — chief executive, finance, operations, technology, AI, go-to-market, or experience — for enterprise and growth-stage clients. The engagement has a cadence, a written brief, and an end.
+> Micap LLC provides part-time executive support for a defined operational or technology initiative. We agree on responsibilities, decision authority and a handover plan up front.
 
-[Discuss this work](/contact.md)
+Fractional Executive Services from Micap LLC for technology delivery, AI adoption and business operations.
 
-## Fractional Executive Services
+[Discuss your project](/contact/?practice=fractional)
 
-Three clusters
+## What we cover
 
-Fractional C-suite leadership: CEO, CFO, COO, CTO, CAIO, CMO/GTM, and CXO.
+[Section anchor](/fractional/#fractional-executive-services)
 
-Our executives step into the seat and run it. The scope is a defined slice of leadership — chief executive, finance, operations, technology, AI, go-to-market, or experience — for enterprise and growth-stage clients. The engagement has a cadence, a written brief, and an end.
+### 01 Leadership & Operations
 
-### Leadership & Operations
+Coordinate priorities across departments, establish a reporting rhythm and resolve operational bottlenecks.
 
-When the company needs a chief executive or an operator in the seat through a transition, a turnaround, or a scale-up.
+[On this page](/fractional/#leadership-operations)
 
-#### Fractional CEO
+### 02 Technology & AI
 
-Our executives step into the chief executive seat and run it: strategy, leadership through transitions, turnarounds, scaling, and board and investor relations.
+Oversee software delivery, assess vendor proposals and guide adoption of AI workflows.
 
-#### Fractional COO
+[On this page](/fractional/#technology-ai)
 
-Our executives step into the operations seat and run it part time, inside the client’s team and reporting rhythm.
+### 03 Finance & Growth
 
-### Technology & AI
+Connect project spending to operating milestones and make commitments visible to leadership.
 
-When technology, AI adoption, or the experience of the product has to be run, not only reviewed.
+[On this page](/fractional/#finance-growth)
 
-#### Fractional CTO
+## A question we can help answer
 
-Our executives step into the technology seat and run it part time, inside the client’s team and reporting rhythm.
+### How do we keep a rollout on track?
 
-#### Fractional CAIO
+We agree on the decisions that need executive attention, review progress with the people doing the work and maintain a record of risks and commitments through handover.
 
-Our executives take the Chief AI Officer seat and run it: AI strategy, governance, adoption roadmaps, and vendor and model selection, tied to the operating plan.
+## Discuss your project.
 
-#### Fractional CXO
-
-Our executives step into the C-suite seat the company needs, including chief experience, and run that scope.
-
-### Finance & Growth
-
-When finance and go-to-market have to be run against the same plan: capital, positioning, and demand.
-
-#### Fractional CFO
-
-Our executives step into the finance seat and run it part time, inside the client’s team and reporting rhythm.
-
-#### Fractional GTM and CMO-style leadership
-
-Our executives step into go-to-market leadership and run it: strategy, positioning, demand generation, and revenue and marketing operations.
-
-## How a fractional engagement runs
-
-### 01 Step into the seat
-
-Our executives step into the seat and run it.
-
-### 02 A defined slice
-
-The scope is a defined slice of leadership — chief executive, finance, operations, technology, AI, go-to-market, or experience — for enterprise and growth-stage clients.
-
-### 03 A cadence, a brief, and an end
-
-The engagement has a cadence, a written brief, and an end.
-
-## Background
-
-Fractional Executive Services puts an executive in the seat without a full-time hire.
-
-Three clusters: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM).
-
-## The other divisions
-
-- [Software Development & Digital Transformations](/software.md): Scoping, architecture, and delivery advice for enterprises deciding what software is worth building.
-- [Business](/business.md): Operating advice for enterprise and growth-stage clients: which efforts run now, which wait, and how people and money are sequenced.
-- [Construction Services](/construction.md): Construction management, value engineering, and cost-overrun prevention for capital projects.
-- [Real Estate Advising & Strategy](/real-estate.md): Owner’s representation, capital, acquisitions, and value-add for owners of portfolios and single assets.
-
-## Tell us what you are deciding.
-
-A short note is enough. It reaches the practice.
-
-[Start a conversation](/contact.md)
+[Request a discovery call](/contact/?request=call&practice=fractional)
 
 [info@micap.pro](mailto:info@micap.pro)

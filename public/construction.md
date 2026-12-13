@@ -1,68 +1,49 @@
-# Construction Services
+# Built Environment
 
-> Construction management for capital projects. Scope, cost, schedule, value engineering, and the work of keeping an overrun from becoming the plan.
+> We provide construction management, value engineering and cost-overrun prevention from design review through closeout. We advise on mission-critical facilities, battery energy storage systems (BESS) and solar projects.
 
-[Discuss this work](/contact.md)
+Micap LLC provides construction management, value engineering and cost-overrun prevention for capital projects through its Built Environment & Real Estate Services practice.
 
-## What the work covers
+[Discuss your project](/contact/?practice=construction)
+
+## What we cover
+
+[Section anchor](/construction/#scope)
 
 ### 01 Construction management
 
-Design, procurement, and delivery held to the scope the owner actually approved.
+Coordinate design, procurement and field work against the approved scope, budget and schedule.
 
 ### 02 Value engineering
 
-Cost taken out where it does not damage the asset. The point is a better project, not a cheaper bid that returns as a change order.
+Compare material and design alternatives against installation cost, long-term performance and maintenance needs.
 
 ### 03 Cost-overrun prevention
 
-Contingencies, change control, and a definition of done that the budget can survive.
+Review allowances, contingencies and change orders. Track how proposed changes affect the forecast before approving them.
 
-## Scale of the work
+[Explore Real Estate](/real-estate/)
 
-Experience on a Class A+ multifamily portfolio of over $3 billion. Project size is over $250 million. Annual spend on that portfolio is over $25 million. The same portfolio includes 30+ commercial doors. These figures describe practice capability. They are not a client roster.
+## Capital program experience
 
-- $3 billion+: Class A+ multifamily portfolio
+### Class A+ multifamily portfolio
+
+These figures describe the experience our practices draw on across one portfolio.
+
+- $3 billion+: Portfolio value
 - $250M+: Project size
 - $25M+: Annual spend
 - 3,600+: Units in the program
 - 30+: Commercial doors
 
-## How a construction engagement runs
+## A question we can help answer
 
-### 01 Read it from the owner’s side
+### How can we bring the project back within budget?
 
-Drawings, budget, and contract, with the owner’s risk as the question.
+We review bids, drawings and proposed changes together. We identify savings that preserve performance and show what each alternative means for the schedule.
 
-### 02 Find the usual slip
+## Discuss your project.
 
-Where cost and schedule move on this kind of work, named before they move.
-
-### 03 Stay through the changes
-
-Procurement, changes, and the field coordination those changes require.
-
-### 04 Close with a record
-
-Decisions, costs, and what done means, in a form the owner can keep.
-
-## Background
-
-The construction practice draws on a Class A+ multifamily portfolio of over $3 billion.
-
-Project size in that work is over $250 million. Annual spend on that portfolio is over $25 million, across over 3,600 units and 30+ commercial doors: construction management, value engineering, and cost-overrun prevention. These figures describe practice capability. They are not a client roster.
-
-## The other divisions
-
-- [Fractional Executive Services](/fractional.md): Three clusters of C-suite seats our executives step into and run: Leadership & Operations (CEO, COO), Technology & AI (CTO, CAIO, CXO), and Finance & Growth (CFO, CMO/GTM). Scoped to the decision.
-- [Software Development & Digital Transformations](/software.md): Scoping, architecture, and delivery advice for enterprises deciding what software is worth building.
-- [Business](/business.md): Operating advice for enterprise and growth-stage clients: which efforts run now, which wait, and how people and money are sequenced.
-- [Real Estate Advising & Strategy](/real-estate.md): Owner’s representation, capital, acquisitions, and value-add for owners of portfolios and single assets.
-
-## Tell us what you are deciding.
-
-A short note is enough. It reaches the practice.
-
-[Start a conversation](/contact.md)
+[Request a discovery call](/contact/?request=call&practice=construction)
 
 [info@micap.pro](mailto:info@micap.pro)

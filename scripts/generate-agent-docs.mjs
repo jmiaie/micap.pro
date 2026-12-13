@@ -14,7 +14,6 @@ const sources = [
   "lib/site.ts",
   "lib/legal.ts",
   "lib/markdown-path.ts",
-  "lib/page-copy.ts",
   "lib/legal-content.ts",
   "lib/agent-docs.ts",
 ];

@@ -1,22 +1,22 @@
 # Micap LLC
 
-> Micap LLC is a multinational business and technology consultancy. Five practices — fractional executive services, software, business, construction, and real estate — for enterprise clients.
+> Micap LLC is a consulting firm offering AI Engineering & Software Development, business consulting, fractional executive services, and Built Environment & Real Estate Services.
 
-Write to info@micap.pro. Software lab work and AI engineering sit with the sister firm, Micap AI. Micap LLC is the consulting firm.
+Write to info@micap.pro. Micap LLC is a consulting firm. The four practices are AI Engineering & Software Development, Business Consulting, Fractional Executive Services, and Built Environment & Real Estate Services. Built Environment and Real Estate Advising & Strategy are separate pages inside Built Environment & Real Estate Services. Owner’s Representation leads the real estate page.
 
 ## Practices
 
-- [Fractional Executive Services](/fractional.md): Fractional Executive Services from Micap LLC. Fractional C-suite leadership: CEO, CFO, COO, CTO, CAIO, CMO/GTM, and CXO. Our executives step into the seat and run it.
-- [Software Development & Digital Transformations](/software.md): Software Development & Digital Transformations from Micap LLC. Scoping, architecture, and delivery advice, with lab and AI engineering at sister firm Micap AI.
-- [Business Consulting](/business.md): Business consulting from Micap LLC for enterprise and growth-stage clients. Interim leadership, board and investor work, operating cadence, and capital planning.
-- [Construction Services](/construction.md): Construction Services from Micap LLC. Construction management, value engineering, and cost-overrun prevention.
-- [Real Estate Advising & Strategy](/real-estate.md): Real Estate Advising & Strategy from Micap LLC. Owner’s representation, capital, acquisitions, and value-add for enterprise and private owners.
+- [AI Engineering & Software Development](/software.md): AI Engineering & Software Development by Micap LLC. Custom applications, AI agent deployment, API integrations and workflow automation for enterprises.
+- [Business Consulting](/business.md): Business Consulting from Micap LLC. Process reviews, operating procedures and implementation planning for business teams.
+- [Fractional Executive Services](/fractional.md): Fractional Executive Services from Micap LLC for technology delivery, AI adoption and business operations.
+- [Built Environment](/construction.md): Micap LLC provides construction management, value engineering and cost-overrun prevention for capital projects through its Built Environment & Real Estate Services practice.
+- [Real Estate Advising & Strategy](/real-estate.md): Owner’s Representation leads Real Estate Advising & Strategy at Micap LLC, alongside acquisition reviews and capital planning for properties and portfolios.
 
 ## Firm
 
-- [Home](/index.md): Micap LLC is a multinational business and technology consultancy. Five practices: fractional executive services, software, business, construction, and real estate, for enterprise clients.
-- [About](/about.md): Micap LLC is a multinational business and technology consultancy. Fractional executive services, software, business, construction, and real estate for enterprise clients.
-- [Contact](/contact.md): Contact Micap LLC at info@micap.pro about software, business, construction, or real estate consulting.
+- [Home](/index.md): Micap LLC is a consulting firm offering AI Engineering & Software Development, business consulting, fractional executive services, and Built Environment & Real Estate Services.
+- [Our firm](/about.md): Micap LLC is a consulting firm with four practices and experience in technology, healthcare, legal, manufacturing, real estate, and the built environment.
+- [Contact](/contact.md): Contact Micap LLC at info@micap.pro to discuss a project or request a discovery call with our advisory team.
 
 ## Optional
 

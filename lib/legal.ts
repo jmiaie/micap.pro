@@ -1,12 +1,6 @@
-import { practiceBySlug } from "./site";
+import { practices } from "./site";
 
-export const legalPracticeNames = [
-  "AI & Software Development",
-  practiceBySlug.business.title,
-  practiceBySlug.fractional.title,
-  "Owner\u2019s Representation",
-  practiceBySlug["real-estate"].title,
-] as const;
+export const legalPracticeNames = practices.map((practice) => practice.title);
 
 export function legalPracticeList() {
   const names = [...legalPracticeNames];

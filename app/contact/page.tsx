@@ -1,60 +1,118 @@
-import { ContactForm } from "@/components/ContactForm";
-import { SplitHero } from "@/components/SplitHero";
-import { contactCopy } from "@/lib/page-copy";
+import { CONTACT_EMAIL, practices } from "@/lib/site";
+import { Arrow } from "@/components/Frame";
 import { pageMetadata } from "@/lib/metadata";
-import { CONTACT_EMAIL } from "@/lib/site";
-
 export const metadata = pageMetadata({
   title: "Contact",
-  description: contactCopy.metaDescription,
+  description:
+    "Contact Micap LLC at info@micap.pro to discuss a project or request a discovery call with our advisory team.",
   path: "/contact/",
 });
-
-export default function ContactPage() {
+export default function Contact() {
   return (
-    <>
-      <SplitHero
-        eyebrow={contactCopy.eyebrow}
-        title={contactCopy.title}
-        lede={contactCopy.lede}
-        mediaKey="contact"
+    <section className="wrap pad intake">
+      <div>
+        <p className="label">Contact Micap LLC</p>
+        <h1>Start a conversation.</h1>
+        <p>
+          Tell us about the project, the challenge you face and what you want to
+          accomplish. A short description is enough to start.
+        </p>
+        <p>
+          <a className="link" href={"mailto:" + CONTACT_EMAIL}>
+            {CONTACT_EMAIL} <Arrow direction="up" />
+          </a>
+        </p>
+        <p className="note">
+          This form prepares an email in your own mail app. The site does not
+          store your message. Please leave out confidential details.
+        </p>
+      </div>
+      <form
+        id="inquiry"
+        action={"mailto:" + CONTACT_EMAIL}
+        method="post"
+        encType="text/plain"
       >
-        <a
-          href={`mailto:${CONTACT_EMAIL}`}
-          className="inline-flex min-h-12 items-center bg-cream px-5 text-sm font-semibold text-ink hover:bg-white"
-        >
-          {CONTACT_EMAIL}
-        </a>
-      </SplitHero>
-
-      <section className="mx-auto grid max-w-page gap-12 px-6 py-16 sm:px-10 sm:py-24 lg:grid-cols-12">
-        <div className="lg:col-span-4">
-          <h2 className="font-display text-3xl font-medium tracking-tight text-ink">
-            {contactCopy.writeHeading}
-          </h2>
-          <p className="mt-4 text-base leading-relaxed text-muted">
-            {contactCopy.writeBefore}
-            <a
-              href={`mailto:${CONTACT_EMAIL}`}
-              className="font-medium text-brass"
-            >
-              {CONTACT_EMAIL}
-            </a>
-            {contactCopy.writeAfter}
-          </p>
-          <h3 className="mt-10 font-display text-2xl font-medium text-ink">
-            {contactCopy.usefulHeading}
-          </h3>
-          <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted">
-            {contactCopy.useful.map((item) => (
-              <li key={item}>{item}</li>
+        <fieldset>
+          <legend>How can we help?</legend>
+          <label>
+            <input type="radio" name="request" value="project" defaultChecked />{" "}
+            Discuss a project
+          </label>
+          <label>
+            <input type="radio" name="request" value="call" /> Request a
+            discovery call
+          </label>
+        </fieldset>
+        <div className="fields">
+          <label>
+            Name
+            <input
+              name="name"
+              autoComplete="name"
+              required
+              maxLength={90}
+              pattern={".*\\S.*"}
+            />
+          </label>
+          <label>
+            Email
+            <input
+              type="email"
+              name="email"
+              required
+              maxLength={150}
+              autoComplete="email"
+            />
+          </label>
+        </div>
+        <label>
+          Organization (optional)
+          <input
+            name="organization"
+            maxLength={100}
+            autoComplete="organization"
+          />
+        </label>
+        <label>
+          Practice
+          <select name="practice">
+            <option value="">Not sure yet</option>
+            {practices.map((p) => (
+              <option key={p.slug} value={p.slug}>
+                {p.nav}
+              </option>
             ))}
-          </ul>
+          </select>
+        </label>
+        <label>
+          How can Micap help with your project?
+          <textarea name="message" required rows={4} maxLength={750} />
+        </label>
+        <label id="availability" hidden>
+          Preferred times and time zone (optional)
+          <input name="availability" maxLength={100} />
+          <small>
+            We’ll confirm availability by email. This request does not reserve a
+            time or opt you into texts.
+          </small>
+        </label>
+        <p className="note">
+          Review and send the draft in your mail app. See our{" "}
+          <a href="/privacy/">Privacy Policy</a> and{" "}
+          <a href="/terms/">Terms of Service</a>.
+        </p>
+        <button type="submit" className="btn">
+          Open email draft <Arrow direction="up" />
+        </button>
+        <div id="fallback" role="status" hidden>
+          <p>
+            If your email app didn’t open, copy the text below into an email to{" "}
+            {CONTACT_EMAIL}. Nothing has been sent by this site.
+          </p>
+          <textarea aria-label="Copy of your inquiry" readOnly rows={6} />
         </div>
-        <div className="border border-line bg-panel p-6 sm:p-8 lg:col-span-8">
-          <ContactForm />
-        </div>
-      </section>
-    </>
+      </form>
+    </section>
   );
 }
