@@ -14,6 +14,9 @@ const meta: Record<string, { priority: number; lastModified?: string }> = {
   "/terms/": { priority: 0.3, lastModified: "2026-12-10" },
 };
 
+// Required by `output: "export"` since Next 15: metadata routes are static.
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((path) => ({
     url: path === "/" ? `${SITE.url}/` : `${SITE.url}${path}`,
