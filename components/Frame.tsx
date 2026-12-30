@@ -168,7 +168,7 @@ export function Figures() {
             ["$250M+", "Project size"],
             ["$25M+", "Annual spend"],
             ["3,600+", "Units in the program"],
-            ["30+", "Commercial doors"],
+            ["Class A", "Retail Spaces"],
           ].map(([n, d]) => (
             <div key={d}>
               <dt>{n}</dt>
