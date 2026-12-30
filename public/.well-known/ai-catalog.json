@@ -1,0 +1,128 @@
+{
+  "specVersion": "1.0",
+  "name": "Micap LLC",
+  "description": "Public markdown documents published by Micap LLC for agents and readers.",
+  "entries": [
+    {
+      "identifier": "urn:air:micap.pro:llms-txt",
+      "displayName": "Micap LLC document index",
+      "description": "Index of the public markdown documents for Micap LLC.",
+      "type": "text/plain",
+      "url": "https://micap.pro/llms.txt",
+      "representativeQueries": [
+        "What practices does Micap LLC offer?",
+        "Where are the markdown documents for Micap LLC?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:index",
+      "displayName": "Home",
+      "description": "Micap LLC is a consulting firm offering AI Engineering & Software Development, business consulting, fractional executive services, and Built Environment & Real Estate Services.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/index.md",
+      "representativeQueries": [
+        "What does Micap LLC do?",
+        "Which practices are on the Micap LLC homepage?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:software",
+      "displayName": "AI Engineering & Software Development",
+      "description": "AI Engineering & Software Development by Micap LLC. Custom applications, AI agent deployment, API integrations and workflow automation for enterprises.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/software.md",
+      "representativeQueries": [
+        "What software work does Micap LLC describe?",
+        "How does Micap LLC describe a first software release?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:business",
+      "displayName": "Business Consulting",
+      "description": "Business Consulting from Micap LLC. Process reviews, operating procedures and implementation planning for business teams.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/business.md",
+      "representativeQueries": [
+        "What does Micap LLC business consulting cover?",
+        "How does Micap LLC describe a process review?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:fractional",
+      "displayName": "Fractional Executive Services",
+      "description": "Fractional Executive Services from Micap LLC for technology delivery, AI adoption and business operations.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/fractional.md",
+      "representativeQueries": [
+        "What fractional executive support does Micap LLC describe?",
+        "Which areas does Micap LLC fractional work cover?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:construction",
+      "displayName": "Built Environment",
+      "description": "Micap LLC provides construction management, value engineering and cost-overrun prevention for capital projects through its Built Environment & Real Estate Services practice.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/construction.md",
+      "representativeQueries": [
+        "What construction work does Micap LLC describe?",
+        "How does Micap LLC describe cost-overrun prevention?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:real-estate",
+      "displayName": "Real Estate Advising & Strategy",
+      "description": "Owner’s Representation leads Real Estate Advising & Strategy at Micap LLC, alongside acquisition reviews and capital planning for properties and portfolios.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/real-estate.md",
+      "representativeQueries": [
+        "What real estate advice does Micap LLC describe?",
+        "How does Micap LLC describe owner’s representation?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:about",
+      "displayName": "Our firm",
+      "description": "Micap LLC is a consulting firm with four practices and experience in technology, healthcare, legal, manufacturing, real estate, and the built environment.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/about.md",
+      "representativeQueries": [
+        "How is Micap LLC organized?",
+        "Which industries does Micap LLC name?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:contact",
+      "displayName": "Contact",
+      "description": "Contact Micap LLC at info@micap.pro to discuss a project or request a discovery call with our advisory team.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/contact.md",
+      "representativeQueries": [
+        "How do I contact Micap LLC?",
+        "What email address does Micap LLC publish?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:privacy",
+      "displayName": "Privacy Policy",
+      "description": "Privacy Policy for Micap LLC. How we handle information from web forms, booking calendars, phone calls, and text messages, and how to opt out or request deletion.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/privacy.md",
+      "representativeQueries": [
+        "How does Micap LLC describe its privacy policy?",
+        "How can someone request deletion from Micap LLC?"
+      ]
+    },
+    {
+      "identifier": "urn:air:micap.pro:terms",
+      "displayName": "Terms of Service",
+      "description": "Terms of Service for the Micap LLC website and text message program, including appointment confirmations, reminders, inquiry replies, and how to opt out.",
+      "type": "text/markdown",
+      "url": "https://micap.pro/terms.md",
+      "representativeQueries": [
+        "What do the Micap LLC website terms cover?",
+        "How does Micap LLC describe opting out of text messages?"
+      ]
+    }
+  ]
+}
